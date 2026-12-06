@@ -1,5 +1,605 @@
 [
   {
+    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+    "description": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+    "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg",
+    "pubDate": "2026-12-06T07:40:00+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Two British men freed after 18 years in Dubai prison",
+    "description": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b4/live/0d8910c0-f145-11f1-98c5-29cf540188c8.jpg",
+    "pubDate": "2026-12-06T07:34:17+00:00",
+    "category": "world"
+  },
+  {
+    "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+    "description": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a930/live/69375d50-efd3-11f1-9d75-35c170d1740c.jpg",
+    "pubDate": "2026-12-06T07:30:21+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Marlyne Barrett, Chicago Med actor, dies at 48",
+    "description": "Barrett announced in 2022 she had been diagnosed with uterine and ovarian cancer and later went into remission after treatment Chicago Med actress Marlyne Barrett, who appeared in almost 200 episodes of the long-running medical drama, has died aged 48. NBC, Universal Television and Wolf Entertainment confirmed her death and paid tribute in a statement on X. Continue reading...",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/06/marlyne-barrett-chicago-med-actor-dies-aged-48",
+    "thumbnail": "https://i.guim.co.uk/img/media/7a88b22e5a30f28e42e2e7fe4d63f783ddd18364/577_494_2326_1860/master/2326.jpg?width=140&quality=85&auto=format&fit=max&s=cba399328ac80724131461da08744fc1",
+    "pubDate": "2026-12-06T07:28:54+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+    "description": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach. Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surf",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+    "thumbnail": "https://i.guim.co.uk/img/media/f6afe74c42550c1a35c279f17f124b43c47c6d5b/0_23_1030_823/master/1030.jpg?width=140&quality=85&auto=format&fit=max&s=9ebd1f1d3d8d9f30219f95770b23a389",
+    "pubDate": "2026-12-06T07:27:39+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+    "description": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+    "pubDate": "2026-12-06T07:26:23+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch",
+    "description": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31ea/live/df2fb840-f145-11f1-98d7-df58b4f9e598.jpg",
+    "pubDate": "2026-12-06T07:24:48+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Niemann wins Australian Open as McIlroy struggles",
+    "description": "Joaquin Niemann wins a play-off to claim his second Australian Open title as Rory McIlroy's unlikely challenge fades with a 73.",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/6c150e40-f146-11f1-98d7-df58b4f9e598.jpg",
+    "pubDate": "2026-12-06T07:17:20+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+    "description": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9LM8ZA__v1__HighRes__FblEngUkrWomenWc2027-1796538892.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T07:15:07+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+    "description": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+    "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/Electricity-company-employee-Mujir-Odallah-has-sustained-fractures-and-bruises-following-an-assault-by-settlers-near-Ramallah.-Al-Jazeera-1796535617.jpeg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T07:14:50+00:00",
+    "category": "world"
+  },
+  {
+    "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+    "description": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned. The former ambassador is on trial over trespassing charges for refu",
+    "link": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+    "thumbnail": "https://i.guim.co.uk/img/media/7b0e46094b044fd4138e37e883f77a08d7a637f4/218_105_2957_2365/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=91416fbd0dce554aa9ddfda36b3afb5e",
+    "pubDate": "2026-12-06T07:00:49+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Netanyahu’s embrace of the far right may bring his demise",
+    "description": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f1ddfdd271-1796152799.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T07:00:36+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Children in war zones cannot wait for another anniversary",
+    "description": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T095140Z_267137451_RC28YOA1JXQJ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796539645.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T06:51:17+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
+    "description": "Large police presence in area ahead of event expected to draw about 15,000 people Get our breaking news email , free app or daily news podcast Jewish community members are beginning to gather at Sydney’s Bondi beach where there is a major security and police presence to remember the victims of a terror attack last December. About 15,000 people were expected to gather at Bondi Beach Park on Sunday evening for the Chabad of Bondi’s event,",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+    "thumbnail": "https://i.guim.co.uk/img/media/6f91fd98586c93826de8f061623d73780ca4c421/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8f9666f233072c3e5085488969679459",
+    "pubDate": "2026-12-06T06:40:36+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
+    "description": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change Get our breaking news email , free app or daily news podcast Australia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool change expected to bring relief to heatwave-affected areas. On Sunday, the Bureau of Meteorology forecast heatwaves to intensify in Australia’s north and west,",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
+    "thumbnail": "https://i.guim.co.uk/img/media/ecf77d3fcef844823b959b532c04938741bc7bb2/175_0_1771_1417/master/1771.jpg?width=140&quality=85&auto=format&fit=max&s=721c1fbec5de66ff7d0dec2fa5455340",
+    "pubDate": "2026-12-06T06:33:20+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMB502X_L.jpg",
+    "pubDate": "2026-12-06T06:24:15+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+    "description": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T064928Z_479545373_RC252PAKT2JM_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796540123.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T06:17:58+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+    "description": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.",
+    "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a933/live/529a6440-f017-11f1-99a1-253766e7ad8b.jpg",
+    "pubDate": "2026-12-06T06:08:17+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
+    "description": "Tom Athron says Fortnum’s is committed to efforts to protect Equality Act as taskforce launches to support inclusive policies The chief executive of Fortnum & Mason has said he was shocked when businesses responded to Donald Trump’s election by scrapping their diversity initiatives, as he vowed to double down on inclusive policies. Tom Athron has had the top job at the royals’ grocer since 2020, and has held senior roles at retailers in",
+    "link": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
+    "thumbnail": "https://i.guim.co.uk/img/media/1610e27115b29eab39e6dd508b5f51d371f9c394/724_1216_1704_1363/master/1704.jpg?width=140&quality=85&auto=format&fit=max&s=1b5789e8c6266bcb3b2b8c99172dcf39",
+    "pubDate": "2026-12-06T06:00:48+00:00",
+    "category": "world"
+  },
+  {
+    "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+    "description": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance. The fresh data comes as the social media ban for young peop",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+    "thumbnail": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/453_0_4343_3475/master/4343.jpg?width=140&quality=85&auto=format&fit=max&s=df4c3f74d71f233638141e435c805486",
+    "pubDate": "2026-12-06T06:00:48+00:00",
+    "category": "world"
+  },
+  {
+    "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+    "description": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanctions experts have told the foreign secretary. Ed Miliband announced the groundbreaking sanctions on unlawful settlements in September when he said the UK govern",
+    "link": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+    "thumbnail": "https://i.guim.co.uk/img/media/ed06d0b6f45e3b2f6ea34bd9817ce31b61f01e16/898_0_4518_3614/master/4518.jpg?width=140&quality=85&auto=format&fit=max&s=fe08464515c523ba11815f6388fe7b28",
+    "pubDate": "2026-12-06T06:00:46+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Donate This Holiday Season: Victims of Lead Pollution Need Your Help",
+    "description": "Lead is still poisoning the developing world.",
+    "link": "https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/06/opinion/06wallace-wells-givingguide/06wallace-wells-givingguide-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-06T06:00:05+00:00",
+    "category": "world"
+  },
+  {
+    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+    "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+    "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/106576205-1591994034788tempuslab_2018.jpg?v=1776442423&w=1920&h=1080",
+    "pubDate": "2026-12-06T06:00:01+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+    "description": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+    "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108563240-1796294200709-gettyimages-2193470324-dsc04985copy.jpeg?v=1796294225&w=1920&h=1080",
+    "pubDate": "2026-12-06T06:00:01+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+    "description": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796536089.jpg?resize=1920%2C1080&quality=80",
+    "pubDate": "2026-12-06T05:48:16+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+    "description": "At least one dead and three others missing, the national emergency services say.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b14e0e714c7b-1796530407.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T05:45:29+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+    "description": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said. The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiati",
+    "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+    "thumbnail": "https://i.guim.co.uk/img/media/4295cec2ad04c6a8989d1c4b5585e0595fcd3379/1270_0_6359_5090/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=5afb099fbe8f78f58a045681972175b5",
+    "pubDate": "2026-12-06T05:15:15+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Putin unlikely to consider Ukraine peace deal before spring, CIA chief says",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/putin-unlikely-to-consider-ukraine-peace-deal-before-spring-cia-chief-says-5069442",
+    "thumbnail": "https://content-media.investing.com/news/moved_LYNXMPEM4P01I_L.jpg",
+    "pubDate": "2026-12-06T05:08:41+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
+    "description": "Liam Neeson races to stop a killer aboard a transatlantic flight in Non-Stop, a tense action thriller co-starring Julianne Moore, now free on YouTube",
+    "link": "https://www.polygon.com/non-stop-free-youtube",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdnost_ec049.jpg",
+    "pubDate": "2026-12-06T05:00:18+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+    "description": "Overwatch's Hudson is dripping with style, and his kit is a direct result of the noir-infused detective persona Blizzard envisioned for him",
+    "link": "https://www.polygon.com/overwatch-hudson-preview",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
+    "pubDate": "2026-12-06T04:30:17+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Hegseth urges Japan to boost defense spending ahead of security review",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
+    "thumbnail": "https://content-media.investing.com/news/LYNXNPEC501G5_M.jpg",
+    "pubDate": "2026-12-06T04:20:41+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Albanian prosecutors probe former defence minister for corruption",
+    "description": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230223__339V6TX__v2__HighRes__UnDiplomacyUkraineRussiaConflict-1796525591.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T04:11:53+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+    "description": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email , free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction. Jess Wilson said the review, one of her first ac",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+    "thumbnail": "https://i.guim.co.uk/img/media/4e727f8df8bf787b207ddd6c5e81550f93a52746/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=5a0024883e2277935455245eba652398",
+    "pubDate": "2026-12-06T03:55:29+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+    "description": "Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.",
+    "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-06T03:49:52+00:00",
+    "category": "world"
+  },
+  {
+    "title": "U.S. blockade could wipe out Iran’s oil revenue by year-end, CIA chief says",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
+    "thumbnail": "https://content-media.investing.com/news/moved_LYNXMPEM280Y8_1200_L.jpg",
+    "pubDate": "2026-12-06T03:41:20+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+    "description": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b14c6b77fc1-1796523703.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-06T03:40:01+00:00",
+    "category": "world"
+  },
+  {
+    "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+    "description": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
+    "link": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05biz-medadv-caps--01-mcjk/05biz-medadv-caps--01-mcjk-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-06T03:29:04+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+    "description": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil N",
+    "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+    "thumbnail": "https://i.guim.co.uk/img/media/7b5ad73d48ee55c89601c4c082d1ea5a7b4129ad/582_982_2063_1651/master/2063.jpg?width=140&quality=85&auto=format&fit=max&s=9cbaa52bdc5aad8004691282d385c104",
+    "pubDate": "2026-12-06T03:26:31+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "pubDate": "2026-12-06T03:21:21+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Surfer dies in shark attack in eastern Australia",
+    "description": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+    "pubDate": "2026-12-06T03:04:45+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+    "description": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-02.45.05-1796525179.png?resize=1200%2C675",
+    "pubDate": "2026-12-06T02:51:02+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Man Dies A Week After Subway Attack, Family Says",
+    "description": "The man, Liang Jiecai, 42, was attacked last month by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
+    "link": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/04met-subway-attack-mediumSquareAt3X-v2.jpg",
+    "pubDate": "2026-12-06T02:39:28+00:00",
+    "category": "world"
+  },
+  {
+    "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+    "description": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+    "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg",
+    "pubDate": "2026-12-06T02:39:16+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+    "description": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T02:28:16+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+    "description": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T02:19:56+00:00",
+    "category": "world"
+  },
+  {
+    "title": "All new sprites in Fortnite Infinite Season 1",
+    "description": "Sprites are back again in Fortnite Infinite Season 1. Here's a list of all the sprites, variants, and their abilities.",
+    "link": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261205_1001_fn_cis1sprites.jpg",
+    "pubDate": "2026-12-06T02:11:21+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+    "description": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T02:02:16+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+    "description": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T02:00:38+00:00",
+    "category": "world"
+  },
+  {
+    "title": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
+    "description": "A flawed, yet intriguing look at a timeless tale about good and evil.",
+    "link": "https://www.polygon.com/jekyll-and-hyde-gothic-horror-streaming-hbo-max",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/127721.jpg",
+    "pubDate": "2026-12-06T02:00:17+00:00",
+    "category": "games"
+  },
+  {
+    "title": "7 Essential Marvel and DC Comics From Rocket Raccoon Co-Creator Bill Mantlo",
+    "description": "Let's celebrate one of American comics' most underrated writers",
+    "link": "https://www.polygon.com/bill-mantlo-marvel-dc-comics-classics",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24632833/james_gunn_talks_about_the_importance_of_rocket_raccoon_in_gaurdains_of_the_galaxy_vol_3.jpeg",
+    "pubDate": "2026-12-06T02:00:17+00:00",
+    "category": "games"
+  },
+  {
+    "title": "All battle pass skins in Fortnite Infinite Season 1",
+    "description": "Here's a list and gallery of all the Fortnite Infinite Season 1 battle pass skins and styles, as well as how you unlock them.",
+    "link": "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg",
+    "pubDate": "2026-12-06T01:42:37+00:00",
+    "category": "games"
+  },
+  {
+    "title": "France to slash Russian tourist visas by half in 2027",
+    "description": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T01:31:54+00:00",
+    "category": "world"
+  },
+  {
+    "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+    "description": "Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.",
+    "link": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac",
+    "thumbnail": "https://www.engadget.com/img/gallery/how-to-rename-a-bluetooth-device-on-your-iphone-ipad-and-mac/l-intro-1796223458.jpg",
+    "pubDate": "2026-12-06T01:30:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "The battle to boost children's speaking skills in the age of screens",
+    "description": "The government says oracy should be the foundation of every lesson in English schools.",
+    "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7118/live/ac5eed40-efd9-11f1-a14b-41252eb5a417.jpg",
+    "pubDate": "2026-12-06T01:28:11+00:00",
+    "category": "world"
+  },
+  {
+    "title": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
+    "description": "Several of the papers look at a police investigation into “apparent inconsistencies\" in evidence given at Lucy Letby’s trial.",
+    "link": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6e8/live/28200c10-f107-11f1-a6a6-b79a3ea5bc49.jpg",
+    "pubDate": "2026-12-06T01:23:24+00:00",
+    "category": "world"
+  },
+  {
+    "title": "ICE officer fired at immigrant as he was fleeing on foot, witnesses say",
+    "description": "Four witnesses to the San Antonio incident told The Post they saw the ICE officer shoot at the man from a distance, raising questions about the agency’s account.",
+    "link": "https://www.washingtonpost.com/immigration/2026/12/05/ice-officer-san-antonio-fired-immigrant-fleeing-foot-witnesses-say",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T01:21:21+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Pentagon seeks $45bn to replenish munitions as Hegseth pushes $1.5T budget",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/pentagon-seeks-45bn-to-replenish-munitions-as-hegseth-pushes-15t-budget-5069368",
+    "thumbnail": "https://content-media.investing.com/news/LYNXMPEE1B1NL_M.jpg",
+    "pubDate": "2026-12-06T01:07:21+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "All new map and weapon loot pool changes in Fortnite Infinite Season 1",
+    "description": "Here's a rundown of everything new in Fortnite Infinite Season 1, from POIs to the weapon loot pool.",
+    "link": "https://www.polygon.com/fortnite-infinite-season-1-map-weapons-loot-pool-poi",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzpcdhbkaep8qj.jpg",
+    "pubDate": "2026-12-06T01:04:57+00:00",
+    "category": "games"
+  },
+  {
+    "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+    "description": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T01:04:55+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+    "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+    "pubDate": "2026-12-06T01:04:36+00:00",
+    "category": "world"
+  },
+  {
+    "title": "The Firing Squad Execution of the Fort Hood Killer",
+    "description": "A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.",
+    "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-06T01:00:05+00:00",
+    "category": "world"
+  },
+  {
+    "title": "How long do solar batteries usually last?",
+    "description": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.",
+    "link": "https://www.engadget.com/2332945/how-long-solar-batteries-last",
+    "thumbnail": "https://www.engadget.com/img/gallery/how-long-do-solar-batteries-usually-last/l-intro-1796159520.jpg",
+    "pubDate": "2026-12-06T01:00:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Do you need a back-up bank account? Why millions of people already have one",
+    "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+    "pubDate": "2026-12-06T00:57:49+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+    "description": "A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-06T00:56:38+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Five celestial events to look out for this winter",
+    "description": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+    "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
+    "pubDate": "2026-12-06T00:49:54+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Common problems with Fitbit devices and how to fix them",
+    "description": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.",
+    "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them",
+    "thumbnail": "https://www.engadget.com/img/gallery/common-problems-with-fitbit-devices-and-how-to-fix-them/l-intro-1796163989.jpg",
+    "pubDate": "2026-12-06T00:45:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+    "description": "Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-06T00:43:39+00:00",
+    "category": "world"
+  },
+  {
+    "title": "New York City activists rally against plan to raze and rebuild public housing",
+    "description": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development. Private developers are set to construct mixed-income units on a parcel where the Fulton and Elliott-Chelsea houses currently stand in Chelsea.",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+    "thumbnail": "https://i.guim.co.uk/img/media/db89104e725791fbdf34e9f688e605ef73f005aa/219_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=480b4a9d67a79b3be9b7d5745d48e9b4",
+    "pubDate": "2026-12-06T00:43:28+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Hits, misses and hidden gems - the games that made 2026",
+    "description": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+    "pubDate": "2026-12-06T00:37:46+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+    "description": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-06T00:31:13+00:00",
+    "category": "world"
+  },
+  {
+    "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+    "description": "Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.",
+    "link": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro",
+    "thumbnail": "https://www.engadget.com/img/gallery/5-android-phones-that-outlast-the-iphone-18-pro-on-battery-life/l-intro-1796071126.jpg",
+    "pubDate": "2026-12-06T00:30:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+    "description": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T00:28:49+00:00",
+    "category": "world"
+  },
+  {
+    "title": "I let an AI agent organise my life and it became weirdly protective of me",
+    "description": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ad/live/45b1abd0-efef-11f1-94e8-f5fc2bd6120d.jpg",
+    "pubDate": "2026-12-06T00:28:18+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Cars swept away as floods devastate Portugal’s Azores",
+    "description": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores",
+    "thumbnail": "",
+    "pubDate": "2026-12-06T00:21:19+00:00",
+    "category": "world"
+  },
+  {
+    "title": "The Disney star who turned Eurovision setback into pop success",
+    "description": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
+    "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0fa/live/e7ac5540-ef02-11f1-bad7-0745fecd5ac2.jpg",
+    "pubDate": "2026-12-06T00:19:34+00:00",
+    "category": "world"
+  },
+  {
     "title": "10 fun tiny gadgets you've probably never heard of",
     "description": "Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.",
     "link": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of",
@@ -24,8 +624,8 @@
     "category": "technology"
   },
   {
-    "title": "Iran war live: IRGC says 5 tankers on fire; Hezbollah protests in Beirut",
-    "description": "Hezbollah says its supporters will continue protests against decision to send a weapons case to security court.",
+    "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+    "description": "Top diplomats from six countries meet in Doha and call for intensified diplomacy to de-escalate tensions, Riyadh says.",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
     "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T122311Z_1355509505_RC201PAS2HUR_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS-1796514999.jpg?resize=1920%2C1440",
     "pubDate": "2026-12-06T00:00:00+00:00",
@@ -37,14 +637,6 @@
     "link": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad",
     "thumbnail": "",
     "pubDate": "2026-12-05T23:56:21+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-    "description": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
-    "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-05T23:50:47+00:00",
     "category": "world"
   },
   {
@@ -96,14 +688,6 @@
     "category": "world"
   },
   {
-    "title": "Search under way for surfer after suspected shark attack on NSW south coast",
-    "description": "State’s ambulance service responded to call about possible shark attack at Handkerchief beach, south of Narooma, on Sunday morning Surf lifesavers say they have retrieved a surfboard from a remote beach near Narooma on the New South Wales south coast, as they search for a missing person following a suspected shark attack. Authorities have closed beaches between Dalmeny and Bermagui amid the large-scale search and rescue operation, invol",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-    "thumbnail": "https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=466bb3f1efbcad9de63ebb40a6363380",
-    "pubDate": "2026-12-05T23:41:30+00:00",
-    "category": "world"
-  },
-  {
     "title": "Bethlehem Christmas tree lights up during troubled times",
     "description": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times",
@@ -134,14 +718,6 @@
     "thumbnail": "https://www.engadget.com/img/gallery/clear-cache-vs-clear-storage-on-android-whats-the-difference/l-intro-1796148396.jpg",
     "pubDate": "2026-12-05T23:30:00+00:00",
     "category": "technology"
-  },
-  {
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-    "pubDate": "2026-12-05T23:09:51+00:00",
-    "category": "world"
   },
   {
     "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
@@ -192,7 +768,7 @@
     "category": "world"
   },
   {
-    "title": "Chaos, confusion and a game that nearly didn't happen",
+    "title": "Chaos and confusion at the Man United game that almost didn't happen",
     "description": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
     "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
@@ -276,7 +852,7 @@
     "description": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
     "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
     "thumbnail": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-05T22:08:10+00:00",
+    "pubDate": "2026-12-05T22:08:11+00:00",
     "category": "finance"
   },
   {
@@ -416,6 +992,14 @@
     "category": "world"
   },
   {
+    "title": "13 goals, stunning comeback & late drama - a Loco game in Highlands",
+    "description": "The Highland League delivers a thriller for the ages as Inverurie Locos hit back from 5-1 down to win a 13-goal thriller with Forres Mechanics.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef37/live/51e695d0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg",
+    "pubDate": "2026-12-05T21:06:23+00:00",
+    "category": "world"
+  },
+  {
     "title": "US executes Fort Hood shooter by military firing squad",
     "description": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years. Hasan went to his death – hotly pursued by the US defense secretary, Pete Hegseth – inside the same military base where he carried ou",
     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
@@ -453,7 +1037,7 @@
     "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
     "pubDate": "2026-12-05T20:56:26+00:00",
-    "category": "world"
+    "category": "technology"
   },
   {
     "title": "Yo, one of the most pointless apps ever, is back",
@@ -472,7 +1056,7 @@
     "category": "world"
   },
   {
-    "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
     "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
@@ -749,7 +1333,7 @@
     "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
     "thumbnail": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a",
     "pubDate": "2026-12-05T19:15:21+00:00",
-    "category": "world"
+    "category": "technology"
   },
   {
     "title": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans",
@@ -824,7 +1408,7 @@
     "category": "world"
   },
   {
-    "title": "Hezbollah says it is launching political movement to defend its existence",
+    "title": "Hezbollah says it is launching political campaign to defend its existence",
     "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
     "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
@@ -869,6 +1453,14 @@
     "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
     "thumbnail": "",
     "pubDate": "2026-12-05T18:25:34+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+    "description": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
+    "pubDate": "2026-12-05T18:09:12+00:00",
     "category": "world"
   },
   {
@@ -1381,14 +1973,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
     "thumbnail": "",
     "pubDate": "2026-12-05T15:01:59+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Man Dies A Week After Subway Attack, Family Says",
-    "description": "The man, Liang Jiecai, 42, had been attacked by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
-    "link": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/01met-subway-attack-2-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-05T15:01:46+00:00",
     "category": "world"
   },
   {
@@ -2008,14 +2592,6 @@
     "category": "world"
   },
   {
-    "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
-    "description": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
-    "link": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/05/multimedia/05biz-medadv-caps--01-mcjk/05biz-medadv-caps--01-mcjk-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-05T10:02:06+00:00",
-    "category": "finance"
-  },
-  {
     "title": "What an expert in good neighboring wishes you'd do for the folks next door",
     "description": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
     "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
@@ -2443,7 +3019,7 @@
     "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
     "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
     "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4744/live/3a1e1050-f0bd-11f1-a094-5fdc692f3e33.jpg",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg",
     "pubDate": "2026-12-05T06:02:51+00:00",
     "category": "world"
   },
@@ -2549,7 +3125,7 @@
     "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
     "thumbnail": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
     "pubDate": "2026-12-05T05:01:08+00:00",
-    "category": "world"
+    "category": "technology"
   },
   {
     "title": "8 Fantasy Books With the Most Expansive Worldbuilding",
@@ -2645,7 +3221,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
     "pubDate": "2026-12-05T03:44:06+00:00",
-    "category": "world"
+    "category": "finance"
   },
   {
     "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
@@ -2821,7 +3397,7 @@
     "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
     "pubDate": "2026-12-05T01:32:28+00:00",
-    "category": "finance"
+    "category": "world"
   },
   {
     "title": "Second US judge blocks Trump's plan to build giant arch",
@@ -3413,6 +3989,14 @@
     "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
     "pubDate": "2026-12-04T21:55:57+00:00",
+    "category": "world"
+  },
+  {
+    "title": "The Real Way A.I. Is Going to Ruin Our Lives",
+    "description": "Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.",
+    "link": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/04/opinion/04tarnoff-still/04tarnoff-still-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-04T21:54:56+00:00",
     "category": "world"
   },
   {
@@ -23414,589 +23998,5 @@
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg",
     "pubDate": "2026-11-29T20:00:10+00:00",
     "category": "world"
-  },
-  {
-    "title": "Security camera vs. video doorbell: Which is the better fit for your home?",
-    "description": "Security cameras and video doorbells have a lot of the same features. Which is best for your home depends on a few factors.",
-    "link": "https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison",
-    "thumbnail": "https://www.engadget.com/img/gallery/security-camera-vs-video-doorbell-which-is-the-better-fit-for-your-home/l-intro-1795535401.jpg",
-    "pubDate": "2026-11-29T20:00:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Is AIPAC losing power in the US?",
-    "description": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
-    "link": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979581.jpg?resize=1920%2C1080&quality=80",
-    "pubDate": "2026-11-29T20:00:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Yahoo Finance",
-    "description": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2Q3blJORENUTVFrWG0wb1dySVJOVWYxOWJabGhXTERDdmJtS1EwallVcjM3NWJ6c1VDempSRFlIMTVsb2FlenRLTXBsazVSXzQzWDFtN080LU9XdDFqWjQ1d29BbXY1UG40N0U0SlYxWi1TSUZ1SUtXVmZKc0lEVkdkNEoxMEZnaURRTVc2VmR0cTFJQjNz?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T20:00:00+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
-    "description": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
-    "link": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026",
-    "thumbnail": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
-    "pubDate": "2026-11-29T19:58:15+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-    "description": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-    "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:55:37+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-    "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-    "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:46:59+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Is the Mac mini a good pick for local AI?",
-    "description": "It's not the best performer out there, but it offers pretty solid bang for the buck.",
-    "link": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai",
-    "thumbnail": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/l-intro-1795533843.jpg",
-    "pubDate": "2026-11-29T19:45:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "France score sensational last-gasp try to win Nations Championship",
-    "description": "A South Africa victory in the final of the Nations Championship looks imminent until Theo Attissogbe scores one of the most dramatic tries of all time, earning France the title in the dying embers of an incredible game.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eff5/live/a5ec6d40-ec2b-11f1-a094-5fdc692f3e33.jpg",
-    "pubDate": "2026-11-29T19:43:40+00:00",
-    "category": "world"
-  },
-  {
-    "title": "KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31",
-    "description": "KuCoin ends Monero spot trading on Nov. 30, 2026 and closes withdrawals on Dec. 31, the second major XMR delisting this month after MEXC. The post KuCoin delists Monero on Nov. 30, suspending deposits and ending withdrawals Dec. 31 appeared first on Cryptonews .",
-    "link": "https://cryptonews.com/news/kucoin-monero-delisting-nov-2026",
-    "thumbnail": "https://cryptonews.com/wp-content/uploads/2026/11/kucoin-monero-delisting-card.jpg",
-    "pubDate": "2026-11-29T19:36:03+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-    "description": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:34:45+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-    "description": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
-    "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:34:45+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
-    "description": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:32:45+00:00",
-    "category": "world"
-  },
-  {
-    "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-    "description": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-    "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:30:23+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’",
-    "description": "In the band’s real and mythologized history, Love was the antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.",
-    "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/11/29/multimedia/29cul-love-appraisal-blzp/29cul-love-appraisal-blzp-mediumSquareAt3X.jpg",
-    "pubDate": "2026-11-29T19:30:15+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Why you probably shouldn't use your old Apple AirPort Express",
-    "description": "It's been almost a decade since Apple last sold one of these things.",
-    "link": "https://www.engadget.com/2326550/why-shouldnt-use-apple-airport-express",
-    "thumbnail": "https://www.engadget.com/img/gallery/why-you-probably-shouldnt-use-your-old-apple-airport-express/l-intro-1795532516.jpg",
-    "pubDate": "2026-11-29T19:30:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Mike Love’s 6 Essential Beach Boys Songs",
-    "description": "Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.",
-    "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/11/29/multimedia/29cul-love-playlist/29cul-love-playlist-mediumSquareAt3X.jpg",
-    "pubDate": "2026-11-29T19:27:06+00:00",
-    "category": "world"
-  },
-  {
-    "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
-    "description": "Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say when it will be introduced Downing Street has said it will bring forward legislation to strip Peter Mandelson of his peerage, after reports the government had shelved plans to remove his title. No 10 said it remained committed to introducing legislation that was announced in the king’s speech in May that would allow Mandelson",
-    "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
-    "thumbnail": "https://i.guim.co.uk/img/media/de8fee41d0c0d6dc3756805716cd316e9bc2b4df/204_19_1626_1301/master/1626.jpg?width=140&quality=85&auto=format&fit=max&s=b63c0a2874f7d254f8edfeaaa618f416",
-    "pubDate": "2026-11-29T19:25:47+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Over 1,000 migrants rescued off Greek coast",
-    "description": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:25:44+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Starlink was reportedly used in Iran's drone attacks against the US",
-    "description": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes.",
-    "link": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us",
-    "thumbnail": "https://www.engadget.com/img/gallery/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/l-intro-1795983049.jpg",
-    "pubDate": "2026-11-29T19:24:12+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-    "description": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-    "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X-v2.jpg",
-    "pubDate": "2026-11-29T19:23:39+00:00",
-    "category": "world"
-  },
-  {
-    "title": "France beat Springboks to win Nations Championship in all-time classic",
-    "description": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9497/live/1d503a00-ec28-11f1-8a8c-2ba7b93aad4a.jpg",
-    "pubDate": "2026-11-29T19:20:51+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Vote counting underway after polls close across Spain",
-    "description": "A voter survey projected Socialist Prime Minister Pedro Sanchez's party would finish second.",
-    "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:20:37+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Your Apple TV 4K may be making your movies look worse, but this setting helps",
-    "description": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it. The streaming box's default settings aren't ideal for movies.",
-    "link": "https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix",
-    "thumbnail": "https://www.engadget.com/img/gallery/your-apple-tv-4k-may-be-making-your-movies-look-worse-but-this-setting-helps/l-intro-1795501462.jpg",
-    "pubDate": "2026-11-29T19:15:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Saudi-led coalition urges Houthis to return to negotiations",
-    "description": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T19:14:13+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
-    "description": "“You are the protagonists in this Anne Rice story.”",
-    "link": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview",
-    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23970752/interview.png",
-    "pubDate": "2026-11-29T19:00:18+00:00",
-    "category": "games"
-  },
-  {
-    "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
-    "description": "Charging your iPhone to 100 percent all the time isn't good for its long-term health, but Apple gives you options to work around this.",
-    "link": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent",
-    "thumbnail": "https://www.engadget.com/img/gallery/how-to-set-an-iphone-charging-limit-to-80-and-why-you-might-want-to/l-intro-1795532269.jpg",
-    "pubDate": "2026-11-29T19:00:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
-    "description": "Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.",
-    "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:57:53+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
-    "description": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the Observer Jilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a publishing sensation. The 1985 novel allegedly borrows from books by the champion showjumpers Caroline Bradley and David Broome. Cooper, who died last year , is also said to have plagiarised the 1949 novel Brat Farrar by J",
-    "link": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
-    "thumbnail": "https://i.guim.co.uk/img/media/eab6159a70d763cc3115451838353d873cace37f/598_520_3625_2901/master/3625.jpg?width=140&quality=85&auto=format&fit=max&s=b291fc62dc1198deeb0be263de8fec81",
-    "pubDate": "2026-11-29T18:47:11+00:00",
-    "category": "world"
-  },
-  {
-    "title": "11 Googlebook settings you may want to change after setting it up",
-    "description": "There are so many ways to make your new Googlebook yours and ease transition from other platforms. Start with these settings.",
-    "link": "https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup",
-    "thumbnail": "https://www.engadget.com/img/gallery/11-googlebook-settings-you-may-want-to-change-after-setting-it-up/l-intro-1795528453.jpg",
-    "pubDate": "2026-11-29T18:45:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Antonelli wins in Qatar despite offering victory to Russell",
-    "description": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
-    "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
-    "pubDate": "2026-11-29T18:40:36+00:00",
-    "category": "world"
-  },
-  {
-    "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-    "description": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
-    "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26",
-    "thumbnail": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg",
-    "pubDate": "2026-11-29T18:40:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Trump-backed crypto token takes another dive",
-    "description": "The WLFI token has fallen more than 90% from its all-time high.",
-    "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:38:49+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "The No. 1 Best Baking Sheet Out of 16 I've Tested (2026)",
-    "description": "You’re going to use this pan more than anything else in the kitchen, and the best one is under $15.",
-    "link": "https://www.bonappetit.com/story/best-baking-sheets",
-    "thumbnail": "https://assets.bonappetit.com/photos/6929cae29543e7ff4a07ffa6/master/pass/11.26_BA_Best%20sheet%20tray.jpg",
-    "pubDate": "2026-11-29T18:37:46+00:00",
-    "category": "food"
-  },
-  {
-    "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
-    "description": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote on Tuesday, but greater than the seven senators who have publicly declared for the Maryland Democrat. In an interview with CBS’s Face the Nation, Van Hollen, se",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
-    "thumbnail": "https://i.guim.co.uk/img/media/6d75338197b0b7a838de04620dd816fe7f4faac6/477_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=33ee53e30c05a18745476f8301c4fc2d",
-    "pubDate": "2026-11-29T18:33:17+00:00",
-    "category": "world"
-  },
-  {
-    "title": "How to change the default browser on your Mac and stop any reverts",
-    "description": "If your chosen browser isn't sticking, here are a few things you can try.",
-    "link": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts",
-    "thumbnail": "https://www.engadget.com/img/gallery/how-to-change-the-default-browser-on-your-mac-and-stop-any-reverts/l-intro-1795528382.jpg",
-    "pubDate": "2026-11-29T18:30:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Spain election results live: Early count indicates tight race",
-    "description": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:27:24+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-    "description": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
-    "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/089bca49d9f5290ea633539b959092655e4d5dd0-1250x654.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "pubDate": "2026-11-29T18:27:05+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-    "description": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-    "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy",
-    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
-    "pubDate": "2026-11-29T18:23:27+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-    "description": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:18:29+00:00",
-    "category": "world"
-  },
-  {
-    "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
-    "description": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
-    "link": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase",
-    "thumbnail": "https://www.engadget.com/img/gallery/when-is-it-worth-investing-in-a-graphics-card-repair-vs-buying-a-new-one/l-intro-1795493870.jpg",
-    "pubDate": "2026-11-29T18:15:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
-    "description": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
-    "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:08:22+00:00",
-    "category": "world"
-  },
-  {
-    "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-    "description": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
-    "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-coalition-ktpq/20int-israel-coalition-ktpq-mediumSquareAt3X.jpg",
-    "pubDate": "2026-11-29T18:03:31+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Switzerland votes to ease strict restrictions on arms exports",
-    "description": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s traditional neutrality. In a referendum on Sunday 54.3% of voters accepted changes to export rules that will mean arms can be exported more easily to western allies, including EU m",
-    "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
-    "thumbnail": "https://i.guim.co.uk/img/media/ad8f9bdf32cff8c9bf43defd6ecc004997469b1c/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=2a2b91f8e7d140c2e14ac20f124b7583",
-    "pubDate": "2026-11-29T18:02:14+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-    "description": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
-    "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:00:21+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week - Yahoo Finance",
-    "description": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU090bFNSVUJGb0FJYnp3VDQzZmh0YnhlMlFEUWxOaG8wU2JiYjkwWmNFcjdNX2pnVlZYcTNYVjk5Z0wtSW1VaHhJS1pvRjB6a200Tk5iMWxMV2NEelRNZVREX25QelVuOG5wRThVZTZkU2l0ei15UGpUaTQzY25DMC1nUFRudEN5S3FabWd6RmNZNjBzVFl3TDdueEU?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:00:02+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Which Amazon Kindle models are good for reading manga and comics?",
-    "description": "The rise of color E Ink screens has made reading comics on a Kindle better than ever.",
-    "link": "https://www.engadget.com/2326387/amazon-kindle-models-good-for-reading-magna-comics",
-    "thumbnail": "https://www.engadget.com/img/gallery/which-amazon-kindle-models-are-good-for-reading-manga-and-comics/l-intro-1795527500.jpg",
-    "pubDate": "2026-11-29T18:00:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-    "description": "At over $300, the QuietOn are a pricey purchase.",
-    "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T18:00:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
-    "description": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
-    "link": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:54:57+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
-    "description": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
-    "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:49:25+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-    "description": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips. Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is w",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-    "thumbnail": "https://i.guim.co.uk/img/media/4b07115cf38d4d9f8abda8d52c00247747f5cd97/391_0_2975_2380/master/2975.jpg?width=140&quality=85&auto=format&fit=max&s=e28de572efbc12a1713d82c9501be509",
-    "pubDate": "2026-11-29T17:48:30+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Iran reportedly used Starlink in war with US",
-    "description": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]",
-    "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:46:01+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "How to tell if a USB-C port is damaged",
-    "description": "Learn how to tell if your USB-C port is damaged, spot common warning signs and rule out cables and debris as the cause of charging and connection issues.",
-    "link": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged",
-    "thumbnail": "https://www.engadget.com/img/gallery/how-to-tell-if-a-usb-c-port-is-damaged/l-intro-1795440252.jpg",
-    "pubDate": "2026-11-29T17:45:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Samsung will reportedly reveal its first humanoid robot at CES",
-    "description": "The debut will follow up on the company's recently-created robotics division.",
-    "link": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces",
-    "thumbnail": "https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/l-intro-1795973327.jpg",
-    "pubDate": "2026-11-29T17:43:03+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-    "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-    "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
-    "pubDate": "2026-11-29T17:36:28+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
-    "description": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
-    "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:35:01+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-    "description": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-    "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:35:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
-    "description": "Here's where to find all the currently available map fragments in Fortnite's Chapter 7 mini season.",
-    "link": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations",
-    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261101_1001_fn_mapfragment0.jpg",
-    "pubDate": "2026-11-29T17:34:48+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Myanmar air raids kill at least 70 civilians, including children",
-    "description": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
-    "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:32:53+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack",
-    "description": "Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.",
-    "link": "https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/11/29/multimedia/29xp-driver-gtbq/29xp-driver-gtbq-mediumSquareAt3X.jpg",
-    "pubDate": "2026-11-29T17:30:20+00:00",
-    "category": "world"
-  },
-  {
-    "title": "You can save and store your Snapchat memories for free – here's how",
-    "description": "Learn how to download Snapchat Memories, save future Snaps to your phone and back up photos and videos before you exceed Snapchat's 5GB storage limit.",
-    "link": "https://www.engadget.com/2326372/save-and-store-snapchat-memories-for-free",
-    "thumbnail": "https://www.engadget.com/img/gallery/you-can-save-and-store-your-snapchat-memories-for-free-heres-how/l-intro-1795439691.jpg",
-    "pubDate": "2026-11-29T17:30:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-    "description": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:20:51+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
-    "description": "Disney's latest animated movie did worse than the latest Hunger Games and Focker In-Law over Thanksgiving",
-    "link": "https://www.polygon.com/hexed-opening-weekend-box-office",
-    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/disney-s-hexed_teaser_2.jpg",
-    "pubDate": "2026-11-29T17:18:26+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
-    "description": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firm Creditors to troubled Thames Water are expected to offer the UK government a “golden share” in the utility, giving ministers influence over its future as part of a proposed “best and final” rescue package. A consortium of creditors, called London & Valley Water (L&VW), are likely to file an enhanced financia",
-    "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
-    "thumbnail": "https://i.guim.co.uk/img/media/21fce2ff8fcee152f048c7ddf272026d6d77b512/417_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=61a70bed03be4fd596cb649e1d3912ec",
-    "pubDate": "2026-11-29T17:18:09+00:00",
-    "category": "world"
-  },
-  {
-    "title": "10 uses for NFC tags in and around your home",
-    "description": "NFC tags offer tons of great uses around your house, whether that's in the kitchen, your bedroom or attached to appliances.",
-    "link": "https://www.engadget.com/2328181/nfc-tags-practical-home-use",
-    "thumbnail": "https://www.engadget.com/img/gallery/10-uses-for-nfc-tags-in-and-around-your-home/l-intro-1795190529.jpg",
-    "pubDate": "2026-11-29T17:15:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Why your desktop PC keeps waking up by itself (and how to make it stop)",
-    "description": "Random PC wakeups are annoying, but they usually have a clear cause. Windows can help you identify what needs to change.",
-    "link": "https://www.engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop",
-    "thumbnail": "https://www.engadget.com/img/gallery/why-your-desktop-pc-keeps-waking-up-by-itself-and-how-to-make-it-stop/l-intro-1795115983.jpg",
-    "pubDate": "2026-11-29T17:15:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "How GoPro built a better action camera at the exact right time",
-    "description": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as social media caused […]",
-    "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:14:57+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-    "description": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, […]",
-    "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:13:44+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-    "description": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:10:25+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
-    "description": "A fight is escalating over the direction of the political movement that President Trump started.",
-    "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/11/29/multimedia/29pol-maga-lmgk/29pol-maga-lmgk-mediumSquareAt3X.jpg",
-    "pubDate": "2026-11-29T17:09:20+00:00",
-    "category": "world"
-  },
-  {
-    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-    "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-    "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf",
-    "thumbnail": "",
-    "pubDate": "2026-11-29T17:06:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
-    "description": "Farmers call for review of reintroduction programme after bovine TB detected in two wild beavers The release of wild beavers in England may be under threat after two were found dead with bovine tuberculosis. This disease can be devastating to cattle herds, and is the justification for the mass culling of badgers , which also carry bovine tuberculosis (bTB). Farmers have said the release of beavers into the countryside should be stopped.",
-    "link": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
-    "thumbnail": "https://i.guim.co.uk/img/media/b523449e84add986702e527aa13040a57af57471/1478_696_1891_1513/master/1891.jpg?width=140&quality=85&auto=format&fit=max&s=94982536c0e49d4ed6a9bb2d38d333ca",
-    "pubDate": "2026-11-29T17:04:41+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-    "description": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-    "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-    "thumbnail": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png",
-    "pubDate": "2026-11-29T17:01:02+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
-    "description": "The Final Fantasy 15 multimedia project may not have lived up to its biggest ambitions, but the core four castmembers are still worth celebrating",
-    "link": "https://www.polygon.com/final-fantasy-15-10th-anniversary",
-    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg",
-    "pubDate": "2026-11-29T17:00:19+00:00",
-    "category": "games"
   }
 ]
