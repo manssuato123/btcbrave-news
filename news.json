@@ -1,11 +1,995 @@
 [
   {
-    "title": "Stocks Rally After Months of Steep Losses",
+    "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+    "description": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+    "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080",
+    "pubDate": "2026-12-17T23:33:36+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+    "description": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-17T23:28:08+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+    "description": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+    "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+    "pubDate": "2026-12-17T23:25:50+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Scout Motors will manufacture an Audi vehicle in the US",
+    "description": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
+    "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us",
+    "thumbnail": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg",
+    "pubDate": "2026-12-17T23:25:27+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG2D4_L.jpg",
+    "pubDate": "2026-12-17T23:24:56+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
+    "description": "The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.",
+    "link": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-gjkt/00nat-arkansas-gjkt-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T23:22:53+00:00",
+    "category": "world"
+  },
+  {
+    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+    "pubDate": "2026-12-17T23:22:33+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "description": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+    "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
+    "pubDate": "2026-12-17T23:21:06+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+    "description": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+    "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
+    "thumbnail": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
+    "pubDate": "2026-12-17T23:18:08+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Third seed Price knocked out of World Championship",
+    "description": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
+    "pubDate": "2026-12-17T23:16:12+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+    "description": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+    "link": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/107109966-NUP_198430_00164r.jpg?v=1695081285&w=1920&h=1080",
+    "pubDate": "2026-12-17T23:15:50+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+    "description": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+    "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108573912-1797547292121-Glemway.jpg?v=1797548907&w=1920&h=1080",
+    "pubDate": "2026-12-17T23:15:12+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Vrancken's Hearts keep believing to secure landmark win",
+    "description": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
+    "pubDate": "2026-12-17T23:14:55+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
+    "description": "Instead of quietly letting it pass, US president set himself up for historic override by both House and Senate US politics – live Some of Donald Trump’s decisions are on brand. Others defy conventional wisdom and turn out to be ahead of the game. Even his most baffling moves can usually be explained by self-interest. But lately the US president appears to be motivated by political masochism. He attacked Iran despite promising no more fo",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+    "thumbnail": "https://i.guim.co.uk/img/media/7ccdeb5d6fd969918abc1e3a5985a1164063f01b/138_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=f5e4a2e684dd042b5aed4f7be898d249",
+    "pubDate": "2026-12-17T23:11:40+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+    "description": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+    "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T23:09:06+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+    "description": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional f",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+    "thumbnail": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8",
+    "pubDate": "2026-12-17T23:06:26+00:00",
+    "category": "world"
+  },
+  {
+    "title": "15-year-old suspect in fatal beating of Jacky Liang released to mother’s custody",
+    "description": "The teenage girl has been charged with attempted assault and menacing in connection with Liang's death on a New York City subway platform.",
+    "link": "https://www.washingtonpost.com/nation/2026/12/17/jacky-liang-case-15-year-old-suspect-released-mothers-custody",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T23:05:37+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Netflix will stream the World Cup in 2030 and 2034",
+    "description": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+    "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0%2C11.965358362453%2C100%2C76.069283275094&w=1200",
+    "pubDate": "2026-12-17T23:04:20+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1TQ_L.jpg",
+    "pubDate": "2026-12-17T23:00:59+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+    "description": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+    "thumbnail": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
+    "pubDate": "2026-12-17T22:59:41+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "description": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+    "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+    "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
+    "pubDate": "2026-12-17T22:55:45+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+    "description": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
+    "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108337039-1784499191844-gettyimages-2286219432-AA_20072026_2888402.jpeg?v=1784499214&w=1920&h=1080",
+    "pubDate": "2026-12-17T22:55:07+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+    "description": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+    "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
+    "pubDate": "2026-12-17T22:53:10+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+    "description": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
+    "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T22:52:33+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+    "description": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year plan to outline a radically different vision of Britain’s welfare state. Burnham announced a new type of benefit that will be used to top up payments temporarily for those who have",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+    "thumbnail": "https://i.guim.co.uk/img/media/b036ac6b988cfff6a6071fb794cd19a0676ec04e/0_0_3405_2724/master/3405.jpg?width=140&quality=85&auto=format&fit=max&s=9067f4f2e6dc13ccf5b2a590cf557a38",
+    "pubDate": "2026-12-17T22:52:16+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+    "description": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots. Duggan, a former US mili",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+    "thumbnail": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=140&quality=85&auto=format&fit=max&s=84d9f253cf1a84ee5fc264bf5f2b4962",
+    "pubDate": "2026-12-17T22:51:33+00:00",
+    "category": "world"
+  },
+  {
+    "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+    "description": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+    "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T22:44:53+00:00",
+    "category": "world"
+  },
+  {
+    "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss",
+    "description": "The medication, called Glemway, offers another option for patients.",
+    "link": "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/10/13/well/00WELL-CAGRISEMA-HFO1/00WELL-CAGRISEMA-HFO1-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T22:43:37+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG119_L.jpg",
+    "pubDate": "2026-12-17T22:43:20+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+    "description": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+    "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+    "thumbnail": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg@png",
+    "pubDate": "2026-12-17T22:41:13+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+    "description": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797547186.jpg?resize=1920%2C1080&quality=80",
+    "pubDate": "2026-12-17T22:40:03+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+    "description": "Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
+    "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T22:37:50+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Curried Red Lentil Soup With Coconut Milk",
+    "description": "A creamy, curried soup you can make on a weeknight, no sweat.",
+    "link": "https://www.bonappetit.com/recipe/curried-lentil-tomato-and-coconut-soup",
+    "thumbnail": "https://assets.bonappetit.com/photos/5a05c9df3388d32a6ed54e97/master/pass/curried-lentil-tomato-and-coconut-soup.jpg",
+    "pubDate": "2026-12-17T22:32:00+00:00",
+    "category": "food"
+  },
+  {
+    "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+    "description": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797546649.jpg?resize=1200%2C675",
+    "pubDate": "2026-12-17T22:31:11+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "description": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
+    "pubDate": "2026-12-17T22:30:26+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+    "description": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
+    "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-entity-list-bcpg/17lutnick-live-entity-list-bcpg-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T22:29:44+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+    "pubDate": "2026-12-17T22:21:37+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Jurassic World Director Officially Tackles Attack on Titan Movie",
+    "description": "Jurassic World: Fallen Kingdom and Society of the Snow director is helming a live-action Attack on Titan movie for Warner Bros.",
+    "link": "https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/attack-on-titan-epic-collage.jpg",
+    "pubDate": "2026-12-17T22:21:34+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Trump ’disappointed so far’ with Fed’s Warsh, says rate cuts could help pay down debt",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt-5093430",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG25M_L.jpg",
+    "pubDate": "2026-12-17T22:18:23+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T22:16:36+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Trump blasts Congress for overriding his Epstein files bill",
+    "description": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T22:16:29+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "description": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+    "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T22:15:31+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+    "description": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+    "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers",
+    "thumbnail": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg",
+    "pubDate": "2026-12-17T22:15:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32eb/live/a7f8fad0-fa3c-11f1-b462-6bbda1ac84cb.jpg",
+    "pubDate": "2026-12-17T22:13:02+00:00",
+    "category": "world"
+  },
+  {
+    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+    "description": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+    "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T22:09:22+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG279_L.jpg",
+    "pubDate": "2026-12-17T22:07:17+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Trading Day: Nvidia supercharges Wall Street surge",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/trading-day-nvidia-supercharges-wall-street-surge-5093771",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG2AJ_L.jpg",
+    "pubDate": "2026-12-17T22:07:03+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Analysis-Housing slump compounds chemical makers’ woes as war-driven costs squeeze profits",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/analysishousing-slump-compounds-chemical-makers-woes-as-wardriven-costs-squeeze-profits-5093173",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1P9_L.jpg",
+    "pubDate": "2026-12-17T22:06:29+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "description": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
+    "pubDate": "2026-12-17T22:02:28+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Friday, Dec. 18, #816",
+    "description": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #816 on Friday, Dec. 18, then all four answers.",
+    "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-18-puzzle-816",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+    "pubDate": "2026-12-17T22:00:04+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+    "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T22:00:03+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 18, #1020",
+    "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1020 on Friday, Dec. 18.",
+    "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-18-puzzle-1020",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+    "pubDate": "2026-12-17T22:00:03+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Today’s NYT Connections Hints and Answers for Friday, Dec. 18, #1286",
+    "description": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,286 on Friday, Dec. 18, then all four answers.",
+    "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-18-puzzle-1286",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+    "pubDate": "2026-12-17T22:00:03+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "pubDate": "2026-12-17T21:59:21+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+    "description": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Ad",
+    "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+    "thumbnail": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
+    "pubDate": "2026-12-17T21:58:47+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:56:23+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
+    "description": "The City Council approved a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that will regulate the company’s delivery practices.",
+    "link": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T21:55:34+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Congress Overrides Trump’s Veto of Epstein Bill",
+    "description": "The overwhelming votes in both the House and Senate amounted to an extraordinary clash between the president and his party on an issue that has continued to dog him.",
+    "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-cong-epstein/17epstein-veto-hp-fzwg-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T21:51:58+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Here’s the latest.",
+    "description": "",
+    "link": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:51:33+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG0Y9_L.jpg",
+    "pubDate": "2026-12-17T21:50:03+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+    "description": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
+    "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/e1212396afff9d6b25bf11fb589808a5d8146ef0-3000x2000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "pubDate": "2026-12-17T21:47:02+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+    "description": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:46:18+00:00",
+    "category": "world"
+  },
+  {
+    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "description": "OpenAI canceled plans to unveil the gadget this year.",
+    "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+    "pubDate": "2026-12-17T21:45:45+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+    "description": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+    "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
+    "pubDate": "2026-12-17T21:44:08+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Was There Life on Venus? If So, It Likely Didn’t Last Long",
+    "description": "New research digs into the planet’s weird spin behavior to project how long a habitable state might have endured.",
+    "link": "https://www.cnet.com/science/space/venus-spin-climate-interaction-study",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Venus-.jpg",
+    "pubDate": "2026-12-17T21:43:16+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Migration to the U.S. hits a low not seen since the 1950s",
+    "description": "Twenty-six states saw declines in international migration, Census Bureau data shows.",
+    "link": "https://www.washingtonpost.com/nation/2026/12/17/us-census-data-reveals-lowest-international-migration-decades",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:42:31+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack",
+    "description": "The girl was held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, in family court at a later date.",
+    "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-subway-hearing-01-tpwl/17met-subway-hearing-01-tpwl-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T21:41:46+00:00",
+    "category": "world"
+  },
+  {
+    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "description": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+    "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:40:31+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude",
+    "description": "It’s also significantly expanded language support for dictation and voice mode.",
+    "link": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Claude_Work_in_voice_mode.png",
+    "pubDate": "2026-12-17T21:38:05+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "I’ve tested many Switch 2 controllers, and these are the best",
+    "description": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+    "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:37:08+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+    "description": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
+    "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+    "thumbnail": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
+    "pubDate": "2026-12-17T21:35:52+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+    "description": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:33:21+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
+    "description": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this.",
+    "link": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25237368/astarion1.png",
+    "pubDate": "2026-12-17T21:33:14+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Lutnick says chip-tracking requirement in the works",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG295_L.jpg",
+    "pubDate": "2026-12-17T21:30:25+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+    "description": "The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.",
+    "link": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-paid-influence-1-qfvz/17biz-paid-influence-1-qfvz-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T21:25:22+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+    "description": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
+    "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T21:24:03+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Sony WF-1000XM5 Earbuds Review: They’re Smaller and Even Better",
+    "description": "Sony’s new flagship noise-canceling earbuds have arrived, and they’re quite impressive in many ways, though expensive at $300.",
+    "link": "https://www.cnet.com/tech/mobile/sony-wf-1000xm5-review",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/1e8dc9d0-5a8a-4aad-a9c8-fea2e08ae35f.jpg",
+    "pubDate": "2026-12-17T21:23:59+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers",
+    "description": "Commerce Secretary Howard Lutnick faced grueling questioning Thursday over his agency’s handling of chip exports.",
+    "link": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:22:32+00:00",
+    "category": "world"
+  },
+  {
+    "title": "First iOS 27.4 Beta Brings New Ways to Search in Safari",
+    "description": "The first beta is pretty light on features, but it also includes code hinting at more to come.",
+    "link": "https://www.cnet.com/tech/services-and-software/ios-27-4-features",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-07.jpg",
+    "pubDate": "2026-12-17T21:21:10+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+    "description": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+    "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+    "thumbnail": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
+    "pubDate": "2026-12-17T21:19:42+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+    "description": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:18:33+00:00",
+    "category": "world"
+  },
+  {
+    "title": "TSX closes higher amid upbeat AI sentiment, rising commodity prices",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/tsx-futures-point-higher-amid-upbeat-ai-sentiment-rising-commodity-prices-5092890",
+    "thumbnail": "https://content-media.investing.com/news/moved_LYNXMPEK9R0C2_L.jpg",
+    "pubDate": "2026-12-17T21:16:10+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "description": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+    "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:15:30+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+    "description": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
+    "link": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:14:42+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Stocks Rally After Weeks of Steep Losses",
     "description": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
     "link": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
     "thumbnail": "",
-    "pubDate": "2026-12-17T20:09:34+00:00",
+    "pubDate": "2026-12-17T21:13:52+00:00",
     "category": "finance"
+  },
+  {
+    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+    "description": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:13:23+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+    "description": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines Sara Brenner, the new acting commissioner of the US Food and Drug Administration (FDA), faced difficult questions from staff on Thursday about her history on vaccines and the administration’s stance on potentially dangerous peptides. Brenner, who held the same spot from January to April 2025, is regaining leader",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+    "thumbnail": "https://i.guim.co.uk/img/media/a784b80971ff35413105cad5c3622a38f8243c47/620_280_2046_1637/master/2046.jpg?width=140&quality=85&auto=format&fit=max&s=d5a0d9608c31c8ba2775793b0891b98d",
+    "pubDate": "2026-12-17T21:11:18+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+    "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108563855-1796320915302-gettyimages-669417408-CHARLES_SCHWAB_EARNS.jpeg?v=1796320929&w=1920&h=1080",
+    "pubDate": "2026-12-17T21:10:37+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+    "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+    "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T21:03:48+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Here are Apple's 2026 top free iPhone apps in the US",
+    "description": "Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.",
+    "link": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026",
+    "thumbnail": "https://www.engadget.com/img/gallery/here-are-apples-2026-top-free-iphone-apps-in-the-us/l-intro-1797488765.jpg",
+    "pubDate": "2026-12-17T21:00:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:58:38+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+    "description": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
+    "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T20:57:09+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+    "description": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+    "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108555162-1795094345284-gettyimages-2305289157-ANTHROPIC_IPO.jpeg?v=1795094366&w=1920&h=1080",
+    "pubDate": "2026-12-17T20:56:22+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Japan’s megabanks near stablecoin trading approval: Report",
+    "description": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png",
+    "pubDate": "2026-12-17T20:55:43+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "description": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+    "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:54:19+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "A Near-Perfect Zombie Classic Is About to Leave Streaming",
+    "description": "Train to Busan, the acclaimed 2016 South Korean zombie thriller, is set to exit Peacock in December.",
+    "link": "https://www.polygon.com/train-to-busan-leaving-peacock-december-2026",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25337606/busan_review_pic.jpg",
+    "pubDate": "2026-12-17T20:52:29+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:52:29+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Celebrate the holidays with this nanoscale Christmas tree",
+    "description": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+    "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+    "pubDate": "2026-12-17T20:51:14+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "At least 13 killed by mudslide in Peruvian Andes",
+    "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
+    "pubDate": "2026-12-17T20:51:07+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Senators Ask Nvidia’s Board and Others to Testify",
+    "description": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+    "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T20:50:30+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
+    "description": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
+    "link": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+    "thumbnail": "https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg",
+    "pubDate": "2026-12-17T20:49:56+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+    "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+    "pubDate": "2026-12-17T20:47:12+00:00",
+    "category": "world"
+  },
+  {
+    "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+    "description": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+    "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him",
+    "thumbnail": "https://media.wired.com/photos/6b2448a35f734d952d8164fa/master/pass/20261217_133902.jpg",
+    "pubDate": "2026-12-17T20:47:10+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+    "description": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
+    "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/0ac61f8a307fcb68db4a704ee92fad053427d725-1440x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "pubDate": "2026-12-17T20:44:33+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+    "description": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:44:18+00:00",
+    "category": "world"
+  },
+  {
+    "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+    "description": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:39:15+00:00",
+    "category": "world"
+  },
+  {
+    "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
+    "description": "A movie based on the horror game Outlast was announced in 2024 , with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it. Now, the film has changed hands, with Neon scooping it up, according to Deadline . While the production company is changing hands, the film's producer, Roy Lee of Vertigo Entertainment, and writer J.T. Petty, remain attached. Lee is no stranger to video game movies, as he p",
+    "link": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life",
+    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/outlastgame.png?w=300",
+    "pubDate": "2026-12-17T20:39:09+00:00",
+    "category": "games"
+  },
+  {
+    "title": "GTA VI had the biggest game launch in US history",
+    "description": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already […]",
+    "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:38:38+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+    "description": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.",
+    "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-lawsuit-topart-fphg/17epstein-live-lawsuit-topart-fphg-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T20:30:58+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Medics viewed tiger attack victim's body without permission, inquest told",
+    "description": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64bb/live/ba74d110-fa33-11f1-9ac5-d55a3ed42023.jpg",
+    "pubDate": "2026-12-17T20:27:27+00:00",
+    "category": "world"
+  },
+  {
+    "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+    "description": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:27:04+00:00",
+    "category": "world"
+  },
+  {
+    "title": "India and the EU sign landmark free trade agreement",
+    "description": "Deal will eventually affect billions of dollars in goods.",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:26:51+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+    "description": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:26:51+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Google Now Shows Only 3 Search Pages Unless You Sign In",
+    "description": "When you get to page 4, you have to “verify you’re a human.”",
+    "link": "https://www.cnet.com/tech/services-and-software/google-search-restricted-login",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-17-at-3.21.20-PM.png",
+    "pubDate": "2026-12-17T20:26:34+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+    "description": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+    "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T20:24:05+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+    "description": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:22:32+00:00",
+    "category": "world"
+  },
+  {
+    "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+    "description": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:21:47+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Iranian FM visits western Africa to build trade and security relations",
+    "description": "Sahel region countries are changing their alliances with Western powers.",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:20:31+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
+    "description": "For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.",
+    "link": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/nat-census-wwk-zpkm/nat-census-wwk-zpkm-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-17T20:19:51+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+    "description": "The company chased EV hype for 12 years with few results.",
+    "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai",
+    "thumbnail": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg",
+    "pubDate": "2026-12-17T20:17:58+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
+    "description": "Though meeting was held to fulfill legal obligations, experts voiced reservations over qualifications of some appointees A federal vaccine advisory commission met with a new slate of vaccine-critical members on Thursday. The commission held four meetings in as many hours, attempting to fulfill a legal requirement that the group meet four times per year. Continue reading...",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
+    "thumbnail": "https://i.guim.co.uk/img/media/b540dfbdf4b37942430c9589d823969c0c32c7cf/126_0_3761_3008/master/3761.jpg?width=140&quality=85&auto=format&fit=max&s=c3545d1b1cdbb8872ccc57048587e19e",
+    "pubDate": "2026-12-17T20:14:22+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+    "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly mov",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+    "thumbnail": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=03d54b8d7b406704575110d08c8f2f7b",
+    "pubDate": "2026-12-17T20:13:32+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+    "description": "PM’s sweeping vision for UK also includes national care service, reduced-price public transport and more council housing Andy Burnham has promised to “build a more hopeful” Britain as he set out his sweeping plan for the country, which drew immediate concern from Buckingham Palace over his commitment to abolish the House of Lords. The proposal to replace parliament’s upper chamber with a senate of the nations and regions was among a raf",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+    "thumbnail": "https://i.guim.co.uk/img/media/d0a6a943e74fd7d88afc676a3dedf4e327c036e5/0_0_7025_5621/master/7025.jpg?width=140&quality=85&auto=format&fit=max&s=66b40d96b5253631fb593012cbdf054e",
+    "pubDate": "2026-12-17T20:11:32+00:00",
+    "category": "world"
+  },
+  {
+    "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+    "description": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T20:11:10+00:00",
+    "category": "world"
   },
   {
     "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -32,11 +1016,27 @@
     "category": "crypto"
   },
   {
+    "title": "H&R Block to Pay $5M Over Steering Eligible Filers Away From Free Taxes. See if You Qualify",
+    "description": "You may qualify for $13.50 per transaction if you meet H&R Block’s settlement requirements.",
+    "link": "https://www.cnet.com/tech/services-and-software/hr-block-5-million-settlement-misleading-filers-free-taxes",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2271673086.jpg",
+    "pubDate": "2026-12-17T20:04:22+00:00",
+    "category": "technology"
+  },
+  {
     "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
     "description": "Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.",
     "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
     "thumbnail": "",
     "pubDate": "2026-12-17T20:02:39+00:00",
+    "category": "world"
+  },
+  {
+    "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+    "description": "Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrorism police investigate threats of imminent bomb attacks that cited the recent attempt to carry out a mass shooting at a mosque in the US city of Milwaukee. Counter-terrorism officers have begun investigating a series of email threats sent to",
+    "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+    "thumbnail": "https://i.guim.co.uk/img/media/8076f4251243d5acb0c02914cc00bc6b67e3f06e/975_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=a2c66562bfc3043d7a215d46e6bf6dc2",
+    "pubDate": "2026-12-17T20:01:31+00:00",
     "category": "world"
   },
   {
@@ -48,20 +1048,20 @@
     "category": "technology"
   },
   {
-    "title": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-back votes – live",
-    "description": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-    "thumbnail": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8",
-    "pubDate": "2026-12-17T19:59:34+00:00",
+    "title": "Watch: Plans to abolish the House of Lords prompts Palace statement",
+    "description": "The BBC understands the prime minister shared his plans for the House of Lords with Buckingham Palace earlier this week.",
+    "link": "https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c13f/live/80ea5860-fa52-11f1-8842-a7f17367fb32.jpg",
+    "pubDate": "2026-12-17T19:56:50+00:00",
     "category": "world"
   },
   {
-    "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-    "description": "Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrorism police investigate threats of imminent bomb attacks that cited the recent attempt to carry out a mass shooting at a mosque in the US city of Milwaukee. Counter-terrorism officers have begun investigating a series of email threats sent to",
-    "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-    "thumbnail": "https://i.guim.co.uk/img/media/8076f4251243d5acb0c02914cc00bc6b67e3f06e/975_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=a2c66562bfc3043d7a215d46e6bf6dc2",
-    "pubDate": "2026-12-17T19:58:47+00:00",
-    "category": "world"
+    "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+    "description": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",
+    "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T19:55:56+00:00",
+    "category": "technology"
   },
   {
     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -70,14 +1070,6 @@
     "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
     "pubDate": "2026-12-17T19:55:41+00:00",
     "category": "technology"
-  },
-  {
-    "title": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
-    "description": "Instead of quietly letting it pass, US president set himself up for historic override by both House and Senate US politics – live Some of Donald Trump’s decisions are on brand. Others defy conventional wisdom and turn out to be ahead of the game. Even his most baffling moves can usually be explained by self-interest. But lately the US president appears to be motivated by political masochism. He attacked Iran despite promising no more fo",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
-    "thumbnail": "https://i.guim.co.uk/img/media/7ccdeb5d6fd969918abc1e3a5985a1164063f01b/138_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=f5e4a2e684dd042b5aed4f7be898d249",
-    "pubDate": "2026-12-17T19:53:47+00:00",
-    "category": "world"
   },
   {
     "title": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026",
@@ -109,7 +1101,7 @@
     "link": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
     "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
     "pubDate": "2026-12-17T19:49:58+00:00",
-    "category": "world"
+    "category": "technology"
   },
   {
     "title": "The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?",
@@ -118,6 +1110,14 @@
     "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-qvwb/00nat-arkansas-qvwb-mediumSquareAt3X.jpg",
     "pubDate": "2026-12-17T19:49:21+00:00",
     "category": "world"
+  },
+  {
+    "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+    "description": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform. Speaking to Mizuho Securities analyst Yasuo Nakane in an interview recorded on November 26 and published on December 17, Totoki said people keep buying new PS5 consoles despite price increases, and, \"We'll need to watch closely whether that momentum continues.\" The PS5 has surpa",
+    "link": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well",
+    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/PS5.png?w=300",
+    "pubDate": "2026-12-17T19:49:19+00:00",
+    "category": "games"
   },
   {
     "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
@@ -152,14 +1152,6 @@
     "category": "world"
   },
   {
-    "title": "Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG0Y9_L.jpg",
-    "pubDate": "2026-12-17T19:42:24+00:00",
-    "category": "finance"
-  },
-  {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "description": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
     "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
@@ -184,6 +1176,14 @@
     "category": "finance"
   },
   {
+    "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
+    "description": "UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.",
+    "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader",
+    "thumbnail": "",
+    "pubDate": "2026-12-17T19:37:13+00:00",
+    "category": "world"
+  },
+  {
     "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
     "description": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
     "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own",
@@ -192,36 +1192,12 @@
     "category": "technology"
   },
   {
-    "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-    "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, mak",
-    "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-    "thumbnail": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=03d54b8d7b406704575110d08c8f2f7b",
-    "pubDate": "2026-12-17T19:35:39+00:00",
-    "category": "world"
-  },
-  {
-    "title": "NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries",
-    "description": "The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.",
-    "link": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T19:34:08+00:00",
-    "category": "world"
-  },
-  {
     "title": "Mexico central bank holds rate at 6.25%, suggests rates will remain steady - Reuters",
     "description": "Mexico central bank holds rate at 6.25%, suggests rates will remain steady Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnBJelQxT0k2clBHZ2J6NnJLa0JaU2VZd281QXhoWmZvXzFPcFR3YnFWNFkzemthT0FjOWVtNnJrSjM2Q2ZoYld0bFRpc2VyaVIxeFhMNGU2VFRYR09DLW1iZVBSS0tHWHdEY3JxTHV1ZWFJbmNPQnRndlhwUjBUTnpvQ3lBZTNVSE1xc2pZTC1UdGxRMmIyQUpncFBpbnkxM3FDSVk2UTkxemV5MVNaUTVydXhiOGFYLVZZ?oc=5",
     "thumbnail": "",
     "pubDate": "2026-12-17T19:33:43+00:00",
     "category": "world"
-  },
-  {
-    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-    "description": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
-    "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108555162-1795094345284-gettyimages-2305289157-ANTHROPIC_IPO.jpeg?v=1795094366&w=1920&h=1080",
-    "pubDate": "2026-12-17T19:32:41+00:00",
-    "category": "finance"
   },
   {
     "title": "‘Avengers: Doomsday’ Couldn’t Break Doctor Doom’s 30-Year Movie Curse",
@@ -240,30 +1216,6 @@
     "category": "world"
   },
   {
-    "title": "Higher benefits will go to people who have paid into system under Burnham’s plan",
-    "description": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year plan to outline a radically different vision of Britain’s welfare state. Burnham announced a new type of benefit that will be used to top up payments temporarily for those who have",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-    "thumbnail": "https://i.guim.co.uk/img/media/b036ac6b988cfff6a6071fb794cd19a0676ec04e/0_0_3405_2724/master/3405.jpg?width=140&quality=85&auto=format&fit=max&s=9067f4f2e6dc13ccf5b2a590cf557a38",
-    "pubDate": "2026-12-17T19:31:24+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Here’s the latest.",
-    "description": "",
-    "link": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T19:31:23+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-    "description": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
-    "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T19:31:23+00:00",
-    "category": "world"
-  },
-  {
     "title": "Small pipes could be a big business—if Autofac can automate it",
     "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
     "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
@@ -278,14 +1230,6 @@
     "thumbnail": "https://i.guim.co.uk/img/media/894459162e6e7d6f181c31a8340815507be815aa/0_0_4284_3427/master/4284.jpg?width=140&quality=85&auto=format&fit=max&s=eb45e470e7f7c3a8d3d7ed91b68bb894",
     "pubDate": "2026-12-17T19:29:19+00:00",
     "category": "world"
-  },
-  {
-    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "description": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-    "pubDate": "2026-12-17T19:29:17+00:00",
-    "category": "finance"
   },
   {
     "title": "In extraordinary act of defiance, Republican Congress quickly overrides Trump Epstein veto - Reuters",
@@ -318,14 +1262,6 @@
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg",
     "pubDate": "2026-12-17T19:24:16+00:00",
     "category": "world"
-  },
-  {
-    "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
-    "description": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
-    "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-entity-list-bcpg/17lutnick-live-entity-list-bcpg-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T19:24:08+00:00",
-    "category": "technology"
   },
   {
     "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
@@ -409,7 +1345,7 @@
   },
   {
     "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-    "description": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him about how China gained access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefi",
+    "description": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that",
     "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
     "thumbnail": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=138be425c7ba5f67ba3556bdfbce3613",
     "pubDate": "2026-12-17T19:15:50+00:00",
@@ -437,14 +1373,6 @@
     "link": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
     "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-jpmorgan-trump-wvcf/16biz-jpmorgan-trump-wvcf-mediumSquareAt3X.jpg",
     "pubDate": "2026-12-17T19:10:12+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-    "description": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.",
-    "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-lawsuit-topart-fphg/17epstein-live-lawsuit-topart-fphg-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T19:09:20+00:00",
     "category": "finance"
   },
   {
@@ -494,14 +1422,6 @@
     "thumbnail": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg",
     "pubDate": "2026-12-17T19:05:41+00:00",
     "category": "technology"
-  },
-  {
-    "title": "What to Know About the Historic Decline in U.S. Immigration",
-    "description": "For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/nat-census-wwk-zpkm/nat-census-wwk-zpkm-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T19:04:50+00:00",
-    "category": "world"
   },
   {
     "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
@@ -589,14 +1509,6 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
     "thumbnail": "",
     "pubDate": "2026-12-17T18:54:03+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-    "description": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
-    "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T18:48:54+00:00",
     "category": "world"
   },
   {
@@ -760,12 +1672,12 @@
     "category": "technology"
   },
   {
-    "title": "Stocks rally with AI-linked shares, euro up after ECB hike",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG119_L.jpg",
-    "pubDate": "2026-12-17T18:13:13+00:00",
-    "category": "finance"
+    "title": "The First Lady Has Done Something Remarkable",
+    "description": "Melania Trump is quietly transforming the parameters of the first lady’s role.",
+    "link": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/18/multimedia/17moaveni-jpgh/17moaveni-jpgh-mediumSquareAt3X-v3.jpg",
+    "pubDate": "2026-12-17T18:11:58+00:00",
+    "category": "world"
   },
   {
     "title": "Samsung revealed some techy kitchen appliances ahead of CES",
@@ -806,14 +1718,6 @@
     "thumbnail": "",
     "pubDate": "2026-12-17T18:07:28+00:00",
     "category": "world"
-  },
-  {
-    "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
-    "description": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
-    "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T18:03:34+00:00",
-    "category": "finance"
   },
   {
     "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
@@ -880,14 +1784,6 @@
     "category": "world"
   },
   {
-    "title": "TSX trades higher amid upbeat AI sentiment, rising commodity prices",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/tsx-futures-point-higher-amid-upbeat-ai-sentiment-rising-commodity-prices-5092890",
-    "thumbnail": "https://content-media.investing.com/news/moved_LYNXMPEK9R0C2_L.jpg",
-    "pubDate": "2026-12-17T17:58:09+00:00",
-    "category": "finance"
-  },
-  {
     "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
     "description": "Is it worth putting some extra power into a standard commuter bike package?",
     "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3",
@@ -912,14 +1808,6 @@
     "category": "finance"
   },
   {
-    "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-    "description": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-    "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T17:53:11+00:00",
-    "category": "world"
-  },
-  {
     "title": "Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release",
     "description": "Stranger Than Heaven, the latest from Yakuza developer RGG Studios, just got a free prologue on PS5 and Xbox.",
     "link": "https://www.polygon.com/stranger-than-heaven-playable-prologue-released",
@@ -933,6 +1821,14 @@
     "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
     "thumbnail": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
     "pubDate": "2026-12-17T17:52:54+00:00",
+    "category": "world"
+  },
+  {
+    "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+    "description": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
+    "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0be/live/9b88a7e0-fa2e-11f1-89f2-4ff09550d950.jpg",
+    "pubDate": "2026-12-17T17:48:25+00:00",
     "category": "world"
   },
   {
@@ -960,14 +1856,6 @@
     "category": "finance"
   },
   {
-    "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG1TQ_L.jpg",
-    "pubDate": "2026-12-17T17:43:42+00:00",
-    "category": "finance"
-  },
-  {
     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
     "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
     "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
@@ -982,14 +1870,6 @@
     "thumbnail": "https://www.gamespot.com/wp-content/uploads/original/1624/16240817/4545867-clair-obscur-landscape.jpg?w=300",
     "pubDate": "2026-12-17T17:42:27+00:00",
     "category": "games"
-  },
-  {
-    "title": "Senators Ask Nvidia’s Board and Others to Testify",
-    "description": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
-    "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T17:41:16+00:00",
-    "category": "finance"
   },
   {
     "title": "Watch: Why has TikTok been fined €1.9 billion?",
@@ -1040,6 +1920,14 @@
     "category": "technology"
   },
   {
+    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "description": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
+    "pubDate": "2026-12-17T17:26:57+00:00",
+    "category": "world"
+  },
+  {
     "title": "Fiona Harvey denies antisemitic harassment of lawyer",
     "description": "Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment.",
     "link": "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo",
@@ -1062,6 +1950,14 @@
     "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/8392ae68-cb20-466d-a228-8d0aac118ce1.jpg",
     "pubDate": "2026-12-17T17:16:46+00:00",
     "category": "technology"
+  },
+  {
+    "title": "Does Andy Burnham's 10-year plan add up?",
+    "description": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/15ce/live/e8e64570-fa32-11f1-857b-116d6e26972c.jpg",
+    "pubDate": "2026-12-17T17:14:37+00:00",
+    "category": "world"
   },
   {
     "title": "How Nvidia’s Chips Transformed A.I. Technology",
@@ -1088,14 +1984,6 @@
     "category": "crypto"
   },
   {
-    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-    "description": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-    "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T17:08:07+00:00",
-    "category": "finance"
-  },
-  {
     "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
     "description": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
     "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
@@ -1110,14 +1998,6 @@
     "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
     "pubDate": "2026-12-17T17:03:13+00:00",
     "category": "technology"
-  },
-  {
-    "title": "Nike is set to report earnings after the bell. Here's what to expect",
-    "description": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
-    "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T17:00:01+00:00",
-    "category": "finance"
   },
   {
     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
@@ -1168,7 +2048,7 @@
     "category": "technology"
   },
   {
-    "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+    "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
     "description": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
     "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
     "thumbnail": "",
@@ -1212,7 +2092,7 @@
     "description": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
     "link": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
     "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-cancer-vaccine-top-kvbz/17biz-cancer-vaccine-top-kvbz-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T16:41:04+00:00",
+    "pubDate": "2026-12-17T16:41:05+00:00",
     "category": "finance"
   },
   {
@@ -1272,8 +2152,8 @@
     "category": "finance"
   },
   {
-    "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-    "description": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+    "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+    "description": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
     "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
     "pubDate": "2026-12-17T16:29:22+00:00",
@@ -1318,14 +2198,6 @@
     "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/w4.png?w=300",
     "pubDate": "2026-12-17T16:19:16+00:00",
     "category": "games"
-  },
-  {
-    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-    "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-    "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108563855-1796320915302-gettyimages-669417408-CHARLES_SCHWAB_EARNS.jpeg?v=1796320929&w=1920&h=1080",
-    "pubDate": "2026-12-17T16:17:21+00:00",
-    "category": "finance"
   },
   {
     "title": "Former Kosovo prime minister slaps lawmaker in parliament",
@@ -1384,8 +2256,8 @@
     "category": "crypto"
   },
   {
-    "title": "When ‘The Simpsons’ debuted, toymakers drew the line at a Bart doll that burped",
-    "description": "On its debut 37 years ago Thursday, the show sparked a national craze — and drew an equal and opposite backlash.",
+    "title": "The arrival of ‘The Simpsons’ sparked a national craze — and a major backlash",
+    "description": "When the show hit the airwaves 37 years ago Thursday, toymakers drew the line at a Bart doll that burped.",
     "link": "https://www.washingtonpost.com/nation/2026/12/17/when-simpsons-debuted-toymakers-drew-line-bart-doll-that-burped",
     "thumbnail": "",
     "pubDate": "2026-12-17T16:07:52+00:00",
@@ -1581,7 +2453,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
     "pubDate": "2026-12-17T15:34:08+00:00",
-    "category": "finance"
+    "category": "world"
   },
   {
     "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
@@ -1824,14 +2696,6 @@
     "category": "world"
   },
   {
-    "title": "GTA VI had the biggest game launch in US history",
-    "description": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already […]",
-    "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T14:54:28+00:00",
-    "category": "games"
-  },
-  {
     "title": "Image of Trump’s face on National Park Service annual pass to be replaced",
     "description": "Image of fire look-out tower at a Colorado national forest to replace photo of Trump on ‘America the Beautiful’ pass An image of a fire look-out tower in Colorado’s Medicine Bow-Routt national forest has been selected to replace an image on the National Park Service’s annual “America the Beautiful” pass that last year featured a photograph of Donald Trump. The rollback of Trump’s image, which had been set alongside a picture of George W",
     "link": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
@@ -1888,14 +2752,6 @@
     "category": "world"
   },
   {
-    "title": "New York City Council votes on delivery bill Amazon has fought for months",
-    "description": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T14:39:23+00:00",
-    "category": "finance"
-  },
-  {
     "title": "Spotify now lets users upload and stream their own audio across devices",
     "description": "With this update, Spotify is playing catch-up with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
     "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices",
@@ -1933,7 +2789,7 @@
     "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
     "thumbnail": "",
     "pubDate": "2026-12-17T14:30:22+00:00",
-    "category": "technology"
+    "category": "ai"
   },
   {
     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
@@ -1976,7 +2832,7 @@
     "category": "finance"
   },
   {
-    "title": "What's in the prime minister's 10-year plan?",
+    "title": "What's in the prime minister's plan?",
     "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
     "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg",
@@ -2037,7 +2893,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
     "pubDate": "2026-12-17T14:04:59+00:00",
-    "category": "finance"
+    "category": "world"
   },
   {
     "title": "Proptech funding falls in 2026, but construction is a clear winner",
@@ -2061,7 +2917,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
     "pubDate": "2026-12-17T14:03:48+00:00",
-    "category": "finance"
+    "category": "world"
   },
   {
     "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
@@ -2120,6 +2976,14 @@
     "category": "games"
   },
   {
+    "title": "Taraji P. Henson’s New Netflix Movie Turns a Shocking Real-Life Reunion Into Magic",
+    "description": "A Chicago woman put her son up for adoption at 17. Decades later, he walked into her South Shore bakery for a cookie—but it was years before either of them learned the truth.",
+    "link": "https://www.bonappetit.com/story/give-me-some-sugah-taraji-p-henson-netflix-tyler-perry",
+    "thumbnail": "https://assets.bonappetit.com/photos/6b23131ed573179621af3a6b/master/pass/Give_Me_Some_Sugah_n_01_31_27_03.jpg",
+    "pubDate": "2026-12-17T14:00:00+00:00",
+    "category": "food"
+  },
+  {
     "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
     "description": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
     "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
@@ -2134,6 +2998,14 @@
     "thumbnail": "https://i.guim.co.uk/img/media/3740f219c46bfa1796dc5a1dbe45d9b1bc7eb15d/127_0_2250_1800/master/2250.jpg?width=140&quality=85&auto=format&fit=max&s=0c56d2e6b1d38a15b0dc38308aa2ef88",
     "pubDate": "2026-12-17T13:58:14+00:00",
     "category": "world"
+  },
+  {
+    "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 18, #2008",
+    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2008 on Friday, Dec. 18, then the answer, plus yesterday’s word.",
+    "link": "https://www.cnet.com/tech/gaming/odays-wordle-hints-answer-december-18-puzzle-2008",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+    "pubDate": "2026-12-17T13:58:00+00:00",
+    "category": "technology"
   },
   {
     "title": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared",
@@ -2280,14 +3152,6 @@
     "category": "world"
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "pubDate": "2026-12-17T13:20:38+00:00",
-    "category": "crypto"
-  },
-  {
     "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
     "description": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
     "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
@@ -2329,7 +3193,7 @@
   },
   {
     "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-    "description": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors",
+    "description": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnerable adults, leading",
     "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
     "thumbnail": "https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=417cb9837e650c48ad1697c86efba4f6",
     "pubDate": "2026-12-17T13:16:11+00:00",
@@ -2715,7 +3579,7 @@
     "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
     "description": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
     "link": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-sf-apartment-hunter-01-chkq/17nat-sf-apartment-hunter-01-chkq-mediumSquareAt3X.jpg",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-sf-apartment-hunter-01-chkq/17nat-sf-apartment-hunter-01-chkq-mediumSquareAt3X-v2.jpg",
     "pubDate": "2026-12-17T12:10:28+00:00",
     "category": "world"
   },
@@ -2741,7 +3605,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
     "pubDate": "2026-12-17T12:02:26+00:00",
-    "category": "finance"
+    "category": "world"
   },
   {
     "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
@@ -2920,8 +3784,8 @@
     "category": "technology"
   },
   {
-    "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
-    "description": "The Nasdaq is higher by 3% as Nvidia surges 10%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
+    "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
+    "description": "The Nasdaq rose 4.2% Thursday and the S&P 500 gained 3.2%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
     "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
     "thumbnail": "",
     "pubDate": "2026-12-17T11:06:15+00:00",
@@ -3117,7 +3981,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
     "pubDate": "2026-12-17T10:07:16+00:00",
-    "category": "finance"
+    "category": "world"
   },
   {
     "title": "'Walking soccer' keeps athletes on the field into old age",
@@ -3126,14 +3990,6 @@
     "thumbnail": "",
     "pubDate": "2026-12-17T10:06:00+00:00",
     "category": "world"
-  },
-  {
-    "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-    "description": "Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.",
-    "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-jwtz/17dc-lutnick-jwtz-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T10:05:04+00:00",
-    "category": "finance"
   },
   {
     "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
@@ -3150,14 +4006,6 @@
     "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-commerce--01-tkqf/17dc-lutnick-commerce--01-tkqf-mediumSquareAt3X.jpg",
     "pubDate": "2026-12-17T10:04:18+00:00",
     "category": "finance"
-  },
-  {
-    "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-    "description": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
-    "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T10:02:36+00:00",
-    "category": "technology"
   },
   {
     "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
@@ -3203,14 +4051,6 @@
     "title": "Chipotle moves away from nonstick grill surfaces after PFAS backlash",
     "description": "Chipotle customers protested after the company said it planned to use nonstick cooking surfaces.",
     "link": "https://www.washingtonpost.com/health/2026/12/17/chipotle-moves-away-nonstick-grills-after-pfas-backlash",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Lutnick tries to shift blame over Nvidia scandal in fiery Senate interrogation",
-    "description": "Commerce Secretary Howard Lutnick faced grueling questioning Thursday over his agency’s handling of chip exports.",
-    "link": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal",
     "thumbnail": "",
     "pubDate": "2026-12-17T10:00:00+00:00",
     "category": "world"
@@ -3717,7 +4557,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
     "pubDate": "2026-12-17T06:22:05+00:00",
-    "category": "finance"
+    "category": "world"
   },
   {
     "title": "I've always been called slow & now I know why - Joyce",
@@ -3779,7 +4619,7 @@
     "title": "Iran War Pushed Global Coal Use to a Record High",
     "description": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
     "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X.jpg",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg",
     "pubDate": "2026-12-17T06:00:06+00:00",
     "category": "finance"
   },
@@ -3796,14 +4636,6 @@
     "description": "Exclusive: Meg Hillier, chair of the cross-party group of MPs, cited need for backstop against political appointments by ‘mad, bad or dangerous governments’ The influential Treasury committee is demanding veto powers over the appointment of the UK’s financial watchdog chair, as it attempts to prevent Donald Trump-style political appointments by “mad, bad or dangerous governments”. The committee’s chair, Labour MP Meg Hillier, has tabled",
     "link": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
     "thumbnail": "https://i.guim.co.uk/img/media/516eefe127765267267f2b3a424c4e86fd7be602/1573_0_2521_2017/master/2521.jpg?width=140&quality=85&auto=format&fit=max&s=64d0c9976baec94763635926fb8b6aa6",
-    "pubDate": "2026-12-17T06:00:05+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The First Lady Has Done Something Remarkable",
-    "description": "Melania Trump is quietly transforming the parameters of the first lady’s role.",
-    "link": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17moaveni-jpgh/17moaveni-jpgh-mediumSquareAt3X.jpg",
     "pubDate": "2026-12-17T06:00:05+00:00",
     "category": "world"
   },
@@ -3997,7 +4829,7 @@
     "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
     "thumbnail": "",
     "pubDate": "2026-12-17T04:53:24+00:00",
-    "category": "technology"
+    "category": "ai"
   },
   {
     "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
@@ -4221,14 +5053,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists",
     "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797473938.jpg?resize=1620%2C1080&quality=80",
     "pubDate": "2026-12-17T02:20:35+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
-    "description": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday, to face charges over allegedly training Chinese fighter pilots. The US has sought the extradition of Duggan, a former US military pilot who became an Austr",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-    "thumbnail": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=140&quality=85&auto=format&fit=max&s=84d9f253cf1a84ee5fc264bf5f2b4962",
-    "pubDate": "2026-12-17T02:05:08+00:00",
     "category": "world"
   },
   {
@@ -6656,7 +7480,7 @@
     "category": "finance"
   },
   {
-    "title": "They were laid off in the AI boom. But they’re still betting on tech",
+    "title": "Tech is booming. Its laid-off workers are scrambling",
     "description": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and t",
     "link": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
     "thumbnail": "https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=140&quality=85&auto=format&fit=max&s=8982e0bb08444646fd46b89b967c4a5a",
@@ -10752,14 +11576,6 @@
     "category": "finance"
   },
   {
-    "title": "Was There Life on Venus? If So, It Likely Didn’t Last Long",
-    "description": "New research digs into the planet’s weird spin behavior to project how long a habitable state might have endured.",
-    "link": "https://www.cnet.com/science/space/venus-spin-climate-interaction-study",
-    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Venus-.jpg",
-    "pubDate": "2026-12-15T19:00:03+00:00",
-    "category": "technology"
-  },
-  {
     "title": "This CPU spec doesn't matter as much as you think",
     "description": "There are many specs to consider when choosing a CPU, whether you're building a gaming or productivity rig. But not all specs are equally important.",
     "link": "https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think",
@@ -10797,7 +11613,7 @@
     "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
     "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
     "pubDate": "2026-12-15T18:49:20+00:00",
-    "category": "technology"
+    "category": "ai"
   },
   {
     "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
@@ -10933,7 +11749,7 @@
     "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
     "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
     "pubDate": "2026-12-15T18:00:31+00:00",
-    "category": "technology"
+    "category": "ai"
   },
   {
     "title": "Why you should never ignore updates on your iOS device",
@@ -23182,821 +23998,5 @@
     "thumbnail": "",
     "pubDate": "2026-12-11T18:26:52+00:00",
     "category": "world"
-  },
-  {
-    "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
-    "description": "One of the big reveals from The Game Awards was the first trailer for the next BioShock game, Memento Mori . The trailer was puzzling to say the least, and that was by design, according to the developers. BioShock boss Rod Fergusson told Variety that the CG trailer was meant to \"speak for itself\" and encourage people to \"start to speculate\" about what's going on. https://www.youtube.com/watch?v=MY6Kkd5XR3Q \"We’ve heard the rumors of wha",
-    "link": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/mementomori-Large.jpeg?w=300",
-    "pubDate": "2026-12-11T18:25:36+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
-    "description": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
-    "link": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed",
-    "thumbnail": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg",
-    "pubDate": "2026-12-11T18:25:15+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Why dim software factories are the way forward",
-    "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:23:07+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Who is 'ethical hacker' behind apparent passport details leak?",
-    "description": "Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked.",
-    "link": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f9b/live/9d4c8510-f5a6-11f1-a11e-7d1d67700488.jpg",
-    "pubDate": "2026-12-11T18:21:46+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Time to get back into Fortnite",
-    "description": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the […]",
-    "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:20:38+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "NYC Mayor Mamdani and council agree on landmark bill that could upend Amazon's delivery model nationwide - Yahoo Finance",
-    "description": "NYC Mayor Mamdani and council agree on landmark bill that could upend Amazon's delivery model nationwide Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUl8wY2UwVnh2azhsNkFTSXNTb3NweFh4eVRSZVg0bExSZlB0TGN4VHVDRzhaSlhKNmJuXzJQZEhJMUlDTmN3U0tZYjRoUXVqMVlMZXRaMzNlc0JkSDFPMExXMHBQeTJlN1AzYnROSW1oWEp1QnNEVURWZmZWOE93LWdIdVVFYzk1WTNjcnVUdjJCcno3UWZaSGxiLUY?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:15:00+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
-    "description": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
-    "link": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cook-lvfb/11dc-cook-lvfb-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T18:14:15+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-    "description": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
-    "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2",
-    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg",
-    "pubDate": "2026-12-11T18:13:47+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "CDC raises measles death toll to 17, resolving contentious debate over data",
-    "description": "The agency also adopted a national standard for counting measles deaths, establishing broader criteria for determining who died of the disease.",
-    "link": "https://www.washingtonpost.com/health/2026/12/11/cdc-raises-measles-death-toll-17-resolving-contentious-debate-over-data",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:13:24+00:00",
-    "category": "world"
-  },
-  {
-    "title": "This is Microsoft’s new Windows 11 wallpaper",
-    "description": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the […]",
-    "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:10:38+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
-    "description": "Capcom-- when it wasn't busy not winning --dropped a new Street Fighter 6 trailer at The Game Awards, showing off Final Fantasy 7's Tifa Lockhart in action. As far as things go, this looked like a pretty standard Street Fighter 6 trailer, full of high-energy attacks, special moves, and meter-burning offense that shows off the fan-favorite character. But if you look closer, you'll see Capcom has done its homework, as Tifa's materia-power",
-    "link": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300",
-    "pubDate": "2026-12-11T18:09:24+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Washington is on track to avert a midnight shutdown as the Senate overcomes a key procedural hurdle - Yahoo Finance",
-    "description": "Washington is on track to avert a midnight shutdown as the Senate overcomes a key procedural hurdle Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOb0NJck4wYzFENjAyRmFqb29UUmFWQ3RobTV0NnUzc0ZjVzlMUnlyeGRZRjhneG9DZjRGRTJvUkZtYUZMMEdsOEJWSW1LV2VhZjBNU3FXQXVVbHZnNWJFZkRHYzVPWXBGVklkYkdqNDhiRXlGdXd0VlZEd3lhTDFQWnhQcEJzUUV1TE5HSzNZS0c2cEE1VklTNVZ4VTVsbXcweTVxZTgtYkVUU3I2bk1aYjlqY1ZRb2VqQWNwdGEzMk13eVo4X2twUGI5ak96SU9CRDBNaEt5MFEwY0JtNm01c0dPdzJuQjNTQkp6OVZ0ekN5TTVHSWc?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:07:07+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "No decision has been made on BBC funding yet, says Burnham",
-    "description": "The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.",
-    "link": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d79e/live/a5521cf0-f58a-11f1-9a25-eb54c6bfc352.jpg",
-    "pubDate": "2026-12-11T18:06:30+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-    "description": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
-    "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:05:32+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-    "description": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but […]",
-    "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T18:02:18+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
-    "description": "A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.",
-    "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11db-huang-bftk/11db-huang-bftk-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T17:56:09+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Public Square: How a story about an election became a series about community",
-    "description": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
-    "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:55:20+00:00",
-    "category": "world"
-  },
-  {
-    "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-    "description": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crossed the Channel in 1066 to become the first Norman king of England. Forensic pathologist Philippe Charlier, who previously examined Adolf Hitler’s teeth to lay to",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-    "thumbnail": "https://i.guim.co.uk/img/media/8f5e28752047f2a4c7c544b4faaeb4e7e2c15774/15_88_3519_2814/master/3519.jpg?width=140&quality=85&auto=format&fit=max&s=c2d0886460f4faf7b03ec0b8540a5518",
-    "pubDate": "2026-12-11T17:51:37+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-    "description": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-    "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg",
-    "pubDate": "2026-12-11T17:48:41+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-    "description": "National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.",
-    "link": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:46:22+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-    "description": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his Boktai vampire hunting games into a solar-powered analog button for my PC. […]",
-    "link": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:45:51+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-    "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-    "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:45:13+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Phones, cars, cookers and more: How Xiaomi can make so many different products",
-    "description": "Xiaomi may not be a big household, but its lineup of gadgets is impressive, leaving some to wonder how it's able to keep up with the broad inventory of tech.",
-    "link": "https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers",
-    "thumbnail": "https://www.engadget.com/img/gallery/phones-cars-cookers-and-more-how-xiaomi-can-make-so-many-different-products/l-intro-1796855082.jpg",
-    "pubDate": "2026-12-11T17:45:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-    "description": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c997/live/da87ec70-f5b6-11f1-8195-9b194497d3ab.jpg",
-    "pubDate": "2026-12-11T17:44:45+00:00",
-    "category": "world"
-  },
-  {
-    "title": "AI shopping is glitchy, messy, and maybe great for business",
-    "description": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
-    "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:44:06+00:00",
-    "category": "ai"
-  },
-  {
-    "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-    "description": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
-    "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
-    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp",
-    "pubDate": "2026-12-11T17:43:44+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Lisa Cook's lawyers say White House is laying groundwork to prosecute her - Yahoo Finance",
-    "description": "Lisa Cook's lawyers say White House is laying groundwork to prosecute her Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWFk1bjFXc05Fa2pMQUJBOUxhN1BPU0s5ZHdtMFFLYWRTZ0pfTkZfLW5EOUlhVmZwS3o4dzZEUjV4ZGJZMmh4WWZlbDJ1a1hHY0tHTFdZQTdQd2JKYmotN1JPNHJKWFVQVEdVOGVnR3I0QWlaTzVsNHZBZU9yajJjM0dKTF9VV2p0c29iVzFmaV9rcnhVMlhyeWM4amJWczdDUnM2Rm5Ta09lZ3h1di1RakRXUk1SbFJBMlNMV0t1NzJOc1MwSFpQclUwME1MU3lMTnc?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:29:23+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-    "description": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee of the CDU, the party of the chancellor, Friedrich Merz, voted unanimously to exclude Mike Mohring, a former state party",
-    "link": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-    "thumbnail": "https://i.guim.co.uk/img/media/3ca761ff0bd949cd25a8d1e407e2f24f232e83fc/647_82_4078_3262/master/4078.jpg?width=140&quality=85&auto=format&fit=max&s=b984946c07b600a91f8b2f000e28e427",
-    "pubDate": "2026-12-11T17:26:22+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-    "description": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702 of the Foreign Intelligence Surveillance Act (FISA) before the holiday recess. But the fight for FISA isn't over yet - the House Rules Committee will reportedly revisit […]",
-    "link": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:23:51+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "What Counts As a Measles Death?",
-    "description": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
-    "link": "https://www.wired.com/story/what-counts-as-a-measles-death",
-    "thumbnail": "https://media.wired.com/photos/6b1b30d560488493d29f15e8/master/pass/2026-12-09T160755Z_2134067465_RC2ZHMA4JF6S_RTRMADP_3_HEALTH-USA-MEASLES-PEDIATRICIANS.jpg",
-    "pubDate": "2026-12-11T17:23:37+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "The CoreWeave panic is overdone. Here's why",
-    "description": "Mike Khouw thinks fear in the neocloud space is overstated",
-    "link": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:21:08+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Our Custom-Built Machine Has Folded the iPhone Duo More Than 1,000,000 Times",
-    "description": "Apple’s first folding phone is in our lab. We’re continuing to fold it 24/7, and it hasn’t broken yet.",
-    "link": "https://www.cnet.com/tech/mobile/iphone-duo-how-we-test-folds",
-    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/2422.jpeg",
-    "pubDate": "2026-12-11T17:18:29+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Google Now Lets You Buy Products Directly From YouTube Ads",
-    "description": "Shoppers can make a purchase instantly, before they have a second thought.",
-    "link": "https://www.cnet.com/tech/services-and-software/google-ucp-buy-products-youtube-ads",
-    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/google-ai-youtube-GettyImages-2277898465.jpg",
-    "pubDate": "2026-12-11T17:07:52+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-    "description": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
-    "link": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T17:05:55+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-    "description": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
-    "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
-    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png",
-    "pubDate": "2026-12-11T17:05:44+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
-    "pubDate": "2026-12-11T17:03:26+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The Best Mobile Games Of 2026 For iOS And Android",
-    "description": "Mobile games are denigrated by some due to some bad apples--those inundated with timers, ads, currencies, and push notifications that all care about you as a user rather than as a player . The very best are quite different, in some cases packaging the same great experiences from PC and console into a more portable package, or otherwise crafting something that bespoke for a phone or tablet. It's just those sorts of games we look for in i",
-    "link": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/GS-Best-Mobiles-Games-2026.jpg?w=300",
-    "pubDate": "2026-12-11T17:00:00+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Rosenior, a Paris derby and the Ligue 1 title race",
-    "description": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b015/live/45ccaff0-f3f7-11f1-a443-271e54337b63.jpg",
-    "pubDate": "2026-12-11T16:57:15+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
-    "description": "The company also says it'll ask before training its AI systems on videos of your home.",
-    "link": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data",
-    "thumbnail": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/l-intro-1797008054.jpg",
-    "pubDate": "2026-12-11T16:56:07+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "What to know about the new US ban on popular hemp products",
-    "description": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg",
-    "pubDate": "2026-12-11T16:54:17+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens - Yahoo Finance",
-    "description": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbEVzbC13cTJVUDlNcXFndWFQZm1qVGVnY1dwQmF1dzRJb2FiQUlQYnN5QVpNR21pN1ZTUUt4UE9Pem5LYWFEMmtuWWpuNzVhdG9Kaks2WTh1UTQydnZKMTRkM2lIbzdSZ21VdXFVWkg2YnNQMk50U0FtVWNEalJES18zRXFmbGxvQ0w1YVJGWDBhS2xkQXFsbzVuenMzNTR4LXY3N3B4NGVIMEU5M0RjZ251UXB3QW5JT1g1TVE3UGpEYnpLNXNwQ1VJdTRqRGZCZkxhd0JSRFdIR01tbmJhVHV1Y0poMzRSVHF2aURCckV3QQ?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T16:52:04+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-    "description": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-    "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse",
-    "thumbnail": "https://media.wired.com/photos/6b1b3ba1d8ffbb729bb963a4/master/pass/Backchannel-Nvidia-Still-Operates-as-Startup-Business-1172486216.jpg",
-    "pubDate": "2026-12-11T16:50:02+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
-    "description": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
-    "link": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T16:45:01+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Don’t Expect Future Remedy Games To Follow Control Resonant’s New Direction",
-    "description": "From neo-noir detective stories to time-breaking action, Remedy Entertainment has never been afraid to change gears between projects. With its two Control games, the studio shifted from a slow-burn mystery full of gunplay to faster, melee-driven action and larger-scale set pieces in Control Resonant , but don't expect that dramatic leap into a new style to become a template for every future Remedy release--it's simply what this specific",
-    "link": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/09/Control-Resonant-1.jpg?w=300",
-    "pubDate": "2026-12-11T16:43:51+00:00",
-    "category": "games"
-  },
-  {
-    "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-    "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-    "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
-    "pubDate": "2026-12-11T16:43:48+00:00",
-    "category": "world"
-  },
-  {
-    "title": "If Your Kid Has a Trump Account, Elon Musk Says He’s Giving Them SpaceX Shares - Yahoo Finance",
-    "description": "If Your Kid Has a Trump Account, Elon Musk Says He’s Giving Them SpaceX Shares Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdEMzWjZCX2dwbW9TemZROEhLbF9hTXFvZFZhWEZqNW40YzNHTGFmRU5VNlh0bUVKV3ZEYkh1YklFRk5TLTVKcGVjRU1CRXZlOEJ4T2ZCNUd3ZTFVbFNkaDZJYTVXV1A1T25jd0R2SGJNRWlGUk9vdXRaT2MtUmFXem1VTE5VY3J1Yjl1OVRtUVctd0xteUNOQ09R?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T16:43:44+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-    "description": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control systems, as reported earlier by the Associated Press and CNBC. In a post on his blog, researcher Eaton Zveare writes that […]",
-    "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T16:41:53+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-    "description": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established.",
-    "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-    "thumbnail": "https://i.guim.co.uk/img/media/afbd84e469074f6e1cd23d4e9569a509d433fef4/347_70_910_728/master/910.jpg?width=140&quality=85&auto=format&fit=max&s=d971a55fb75f12ab557895f95eb7a8a7",
-    "pubDate": "2026-12-11T16:40:42+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The Game Awards 2026: All the biggest news and trailers",
-    "description": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of Xbox and Game Pass. […]",
-    "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T16:38:33+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-    "description": "The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.",
-    "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-google-schools-antitrust-twpv/11biz-google-schools-antitrust-twpv-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T16:36:22+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
-    "description": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
-    "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-nypr-tanner-jhtc/11biz-nypr-tanner-jhtc-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T16:29:23+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-    "description": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-    "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard",
-    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-1152x648-1796664032.jpg",
-    "pubDate": "2026-12-11T16:25:10+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-    "description": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-    "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
-    "pubDate": "2026-12-11T16:21:44+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "The Duskbloods Is Getting A Switch 2 Console, And It Looks Incredible",
-    "description": "In addition to revealing the release date for the Switch 2-exclusive The Duskbloods, Nintendo has announced a limited-edition console--and it looks pretty great. The system and dock feature designs based on the game, including a blood moon design on the back of the dock, while the Joy-Con controllers are blood-red. Check out some images below. Behold. The console sells for $520, which is $20 more than the standard system, and it release",
-    "link": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=300",
-    "pubDate": "2026-12-11T16:21:07+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Kingdom Hearts 4 Teased Final Fantasy’s Return Before Vincent Rose From The Dead",
-    "description": "The Game Awards threw a lot of news and world premiere announcements at the gaming industry last night, with over 60 games taking the stage at some point during the night. Square Enix had a block of announcements all to itself, first with Final Fantasy VII Remake's arrival into Fortnite , then with a trailer for FFVII Revelation itself , and finally Kingdom Hearts 4's trip to The Haunted Mansion --with FFVII's Vincent in tow. However, j",
-    "link": "https://www.gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=300",
-    "pubDate": "2026-12-11T16:11:19+00:00",
-    "category": "games"
-  },
-  {
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T16:10:27+00:00",
-    "category": "ai"
-  },
-  {
-    "title": "We may have spotted the first exomoons",
-    "description": "We're not sure if the planet they're orbiting orbits a star.",
-    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons",
-    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1000x648.jpeg",
-    "pubDate": "2026-12-11T16:08:58+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-    "description": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper u",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-    "thumbnail": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=90a1d17489631f3688130eeeeef66c99",
-    "pubDate": "2026-12-11T16:07:57+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "SEC staff grants no-action relief for Fiat Chain’s ‘use it or lose it’ WIT token",
-    "description": "SEC staff told the Fiat Chain Foundation it will not recommend enforcement action over its unregistered WIT governance token, whose holders forfeit their tokens if they skip a quarterly grant vote. The post SEC staff grants no-action relief for Fiat Chain’s ‘use it or lose it’ WIT token appeared first on Cryptonews .",
-    "link": "https://cryptonews.com/news/sec-fiat-chain-wit-no-action-letter",
-    "thumbnail": "https://cryptonews.com/wp-content/uploads/2026/12/AwpDtR45F8nLZ12OEzXt6_tYcngwMI.jpg",
-    "pubDate": "2026-12-11T16:06:03+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T16:05:06+00:00",
-    "category": "ai"
-  },
-  {
-    "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-    "description": "Sources say the crypto prime broker balked at Payward’s offer.",
-    "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/c6a8d9e5fa0a7902d01bc64094e514fa9a1ac32b-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "pubDate": "2026-12-11T16:03:00+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-    "description": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-    "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3db4/live/37c74ee0-f57a-11f1-bfbb-f7af3aca34ba.png",
-    "pubDate": "2026-12-11T16:02:35+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Bambu Lab’s New P3C 3D Printer Brings High-End Tech in a Cheaper Package",
-    "description": "The latest 3D printer from Bambu gives you flagship technology without the flagship pricing.",
-    "link": "https://www.cnet.com/tech/bambu-lab-p3c-3d-printer-advanced-features",
-    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/KV_c1141a.jpg",
-    "pubDate": "2026-12-11T16:01:20+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
-    "description": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori When you need troubled games shipped, you call Rod Fergusson. Earning a reputation as the industry’s “closer”, having wrapped up stalled titles from Bulletstorm to Gears of War to Diablo IV, Fergusson has made a career of parachuting in and getting fraught",
-    "link": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
-    "thumbnail": "https://i.guim.co.uk/img/media/d3a3f7f7b573659492f86ee7c8dfec504e50a35f/284_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=cf00fcb2044a982c119578c74e69e47a",
-    "pubDate": "2026-12-11T16:00:47+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Jensen Huang had another bad day in Congress",
-    "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T15:59:27+00:00",
-    "category": "ai"
-  },
-  {
-    "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
-    "description": "Over the past decade, the popular cruise ship company committed thousands of offenses.",
-    "link": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11Trav-Carnival-Pollution-wkgz/11Trav-Carnival-Pollution-wkgz-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T15:55:49+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-    "description": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money.",
-    "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/85a1e3aaf1e271c7fd7bb02766e2fdfd9dc62e3b-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "pubDate": "2026-12-11T15:54:34+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air",
-    "description": "The latest update enables more consistent step counting, Google said.",
-    "link": "https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air",
-    "thumbnail": "https://www.engadget.com/img/gallery/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/l-intro-1797003982.jpg",
-    "pubDate": "2026-12-11T15:49:41+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-    "description": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as four people including one of Ukraine’s most senior and decorated military officers were killed by a booby-trap car bomb in Kyiv. “Sadly, many people have been killed,” the Ukrainian president",
-    "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-    "thumbnail": "https://i.guim.co.uk/img/media/5d4983821442d9c655ec58f15f839f960c42f967/673_108_1379_1103/master/1379.jpg?width=140&quality=85&auto=format&fit=max&s=f971c5a8ba377e3a7e96fac7a8c27fa4",
-    "pubDate": "2026-12-11T15:48:47+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The simple way to fix the brightness problem on your Samsung TV",
-    "description": "When a TV is too bright or too dim, it can hinder the user experience and make shows unwatchable. Luckily, for Samsung TVs, there's a few fixes.",
-    "link": "https://www.engadget.com/2342110/how-to-fix-brightness-problem-samsung-smart-tv",
-    "thumbnail": "https://www.engadget.com/img/gallery/the-simple-way-to-fix-the-brightness-problem-on-your-samsung-tv/l-intro-1796855835.jpg",
-    "pubDate": "2026-12-11T15:45:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "In 2026, AI entertainment was still too sloppy for its own good",
-    "description": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T15:35:12+00:00",
-    "category": "ai"
-  },
-  {
-    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-    "description": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-    "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T15:29:07+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
-    "description": "Perps are changing how markets work, and their adoption is accelerating.",
-    "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
-    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/ce621117725152f7248280898ee5e3c49eb8bc14-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "pubDate": "2026-12-11T15:24:33+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Why The Witcher 4 Has Lady Gaga In A Major Role",
-    "description": "One of the big reveals at The Game Awards was that Lady Gaga, Travis Fimmel, and Matthew Lewis have roles in the highly anticipated role-playing game The Witcher 4 . The game's narrative director, Philipp Weber, has shed more light on casting Lady Gaga specifically, saying it wasn't stunt casting. Instead, CD Projekt Red wanted to bring in a big name to embody a \"larger-than-life\" character, Aurelia. \"I would honestly say that, for us,",
-    "link": "https://www.gamespot.com/articles/why-the-witcher-4-has-lady-gaga-in-a-major-role",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=300",
-    "pubDate": "2026-12-11T15:18:54+00:00",
-    "category": "games"
-  },
-  {
-    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-    "description": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
-    "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T15:18:52+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-    "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-    "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8f6/live/7e670ce0-f544-11f1-9603-853cf5de6bc0.png",
-    "pubDate": "2026-12-11T15:11:21+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
-    "description": "An alliance between three major firms could help strengthen Europe’s space sector, which has lagged behind those of the United States and China.",
-    "link": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-europe-space-01-jbfz/00biz-europe-space-01-jbfz-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T15:06:54+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-    "description": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
-    "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-    "thumbnail": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
-    "pubDate": "2026-12-11T15:03:37+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Android Auto’s big redesign is starting to roll out",
-    "description": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's infotainment system, featuring Google's Material 3 Expressive design, full-screen navigation, and a media player that you can […]",
-    "link": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T15:00:08+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Capcom Got 13 Nominations At The Game Awards And Somehow Won Absolutely Nothing",
-    "description": "Capcom has had a phenomenal 2026, dropping several critical--and commercial--wins throughout the year. With Resident Evil Requiem, Onimusha: Way of the Sword, and Pragmata being just some of the company's big game releases for 2026, you'd expect it to at least walk away with a prize or two from The Game Awards , but sadly, Capcom has walked away empty-handed. At this year's TGA event, Capcom had the most nods among publishers, with its",
-    "link": "https://www.gamespot.com/articles/capcom-got-13-nominations-at-the-game-awards-and-somehow-won-absolutely-nothing",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/Requiem-Leon.jpg?w=300",
-    "pubDate": "2026-12-11T14:55:35+00:00",
-    "category": "games"
-  },
-  {
-    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-    "description": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-    "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg",
-    "pubDate": "2026-12-11T14:55:06+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
-    "description": "Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.",
-    "link": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-edison-ceo-01-pcfw/10biz-edison-ceo-01-pcfw-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T14:51:51+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Reports of bitcoin's death have always been greatly exaggerated",
-    "description": "",
-    "link": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
-    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/9abdaceccaa2efc9d934a004a951a51ace4e8bdb-3904x3160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "pubDate": "2026-12-11T14:45:41+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Everything You Need to Get Into Bread Baking From One of the Internet’s Foremost Breadheads",
-    "description": "Andrew Janjigian’s new book Breaducation geeks out on the finer points of dough chemistry and a rundown of the tools that will make your loaves better and more consistent.",
-    "link": "https://www.bonappetit.com/story/breaducation-baking-tools",
-    "thumbnail": "https://assets.bonappetit.com/photos/6b1b212553021103228ce2a3/master/pass/Breaducation_1.jpg",
-    "pubDate": "2026-12-11T14:37:00+00:00",
-    "category": "food"
-  },
-  {
-    "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
-    "description": "The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.",
-    "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-venezuela-kpmg-vlzh/11dc-venezuela-kpmg-vlzh-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-11T14:32:03+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Mamdani to celebrate new trash containers with free tattoos",
-    "description": "Mayor Zohran Mamdani said New Yorkers can commemorate the addition of more than 700 trash bins with free tattoos of rats and rotting apple cores.",
-    "link": "https://www.washingtonpost.com/nation/2026/12/10/mamdani-celebrate-new-trash-containers-with-free-tattoos",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T14:30:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
-    "description": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
-    "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T14:28:19+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
-    "description": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
-    "link": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026",
-    "thumbnail": "https://media.wired.com/photos/6b1b0a2575ee0aa6863bb8aa/master/pass/The-Gift-I'm-Asked-About-Every-Year.jpg",
-    "pubDate": "2026-12-11T14:26:56+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-    "description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T14:24:25+00:00",
-    "category": "ai"
-  },
-  {
-    "title": "7 of the best tech gifts that deserve a spot under the tree",
-    "description": "Here's the best tech under $500 we tested this year.",
-    "link": "https://www.engadget.com/2343253/best-tech-gifts-deserve-spot-under-christmas-tree",
-    "thumbnail": "https://www.engadget.com/img/gallery/7-of-the-best-tech-gifts-that-deserve-a-spot-under-the-tree/l-intro-1796998990.jpg",
-    "pubDate": "2026-12-11T14:23:29+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "GTA 6 Is Now The Biggest Winner In TGA History, But With A Big Asterisk",
-    "description": "Rockstar's GTA 6 won eight total awards at The Game Awards , including overall Game of the Year. Combined with GTA 6's wins for Most Anticipated Game in 2024 and 2025, GTA 6 is now the most celebrated game in the history of the show, surpassing Clair Obscur: Expedition 33, which won nine awards in 2025. The record for awards from a single show, however, continues to belong to Expedition 33. The one and only category that GTA 6 was nomin",
-    "link": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_17_ad0113.jpg?w=300",
-    "pubDate": "2026-12-11T14:13:12+00:00",
-    "category": "games"
-  },
-  {
-    "title": "You Can Now Look Like You’re Living In Cyberpunk 2077, For $599",
-    "description": "This week marked the sixth anniversary of Cyberpunk 2077's (infamous) launch, and as part of the celebration, CD Projekt Red and Viture revealed a new set of Cyberpunk: Edgerunners-themed augmented reality glasses. Like its other models of XR glasses, the Luma Cyber Ultra packs an impressive amount of technology into its frame, as well as some Night City style. It's not the first time that Viture has teamed up with CDPR, but sadly, the",
-    "link": "https://www.gamespot.com/articles/you-can-now-look-like-youre-living-in-cyberpunk-2077-for-599",
-    "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/02_VITURE_LumaCyberUltra_Hero_16x9_NoLogo.jpg?w=300",
-    "pubDate": "2026-12-11T14:11:22+00:00",
-    "category": "games"
-  },
-  {
-    "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-    "description": "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas.",
-    "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-    "thumbnail": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
-    "pubDate": "2026-12-11T14:02:30+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-    "description": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency",
-    "link": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-    "thumbnail": "https://i.guim.co.uk/img/media/8c379c465b09f3b2941c4d170089bcd2642dfaf3/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f69cf38664ca8b4e32e2b42adaadd72a",
-    "pubDate": "2026-12-11T14:00:10+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
-    "description": "People who don’t itemize have been unable in recent years to claim a deduction for contributions. But the 2025 tax law changed that. Itemizers also face new rules.",
-    "link": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/business/11biz-adviser/11biz-adviser-mediumSquareAt3X.png",
-    "pubDate": "2026-12-11T14:00:05+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Indonesia elects new vice president as authorities probe alleged plot",
-    "description": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-    "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-    "thumbnail": "",
-    "pubDate": "2026-12-11T13:55:39+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-    "pubDate": "2026-12-11T13:53:36+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "description": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
-    "pubDate": "2026-12-11T13:47:05+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "NHS contract with Palantir to cost three times original estimate",
-    "description": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6459/live/b936a460-f554-11f1-a3b0-edb0cfb0b68a.png",
-    "pubDate": "2026-12-11T13:44:53+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-    "description": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
-    "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle",
-    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_port_brownsville-1152x648.jpg",
-    "pubDate": "2026-12-11T13:34:23+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-    "description": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
-    "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-    "thumbnail": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png",
-    "pubDate": "2026-12-11T13:33:44+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility",
-    "description": "The Palma 3 offers the ease of e-paper reading and the versatility of Android, all in the size of a smartphone.",
-    "link": "https://www.engadget.com/2343173/boox-palma-3-review",
-    "thumbnail": "https://www.engadget.com/img/gallery/boox-palma-3-review-a-snappy-smartphone-sized-ereader-with-android-versatility/l-intro-1796994691.jpg",
-    "pubDate": "2026-12-11T13:30:00+00:00",
-    "category": "technology"
   }
 ]
