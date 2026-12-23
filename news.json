@@ -1,18 +1,762 @@
 [
   {
-    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-    "description": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
-    "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "pubDate": "2026-12-22T21:27:12+00:00",
-    "category": "technology"
+    "title": "The night of football violence outside Villa Park that took three years to unpick",
+    "description": "Officers relive the violence outside Villa Park and explain the three-year investigation.",
+    "link": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d86/live/bf1d3550-f884-11f1-9aef-8f395e25563d.jpg",
+    "pubDate": "2026-12-23T01:39:26+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Exceptionally mild weather could break Christmas temperature records",
+    "description": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+    "link": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3ea/live/120bbd00-fe1a-11f1-8a12-ff4890b186c7.jpg",
+    "pubDate": "2026-12-23T01:32:25+00:00",
+    "category": "world"
+  },
+  {
+    "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+    "description": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg",
+    "pubDate": "2026-12-23T01:30:12+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+    "description": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-23T01:22:06+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+    "description": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?resize=1920%2C1080&quality=80",
+    "pubDate": "2026-12-23T01:20:45+00:00",
+    "category": "world"
+  },
+  {
+    "title": "ICE fires recruit who told family he was involved in fatal Maine shooting",
+    "description": "David Brouillette was hired in 2025 and told others he shot an immigrant over the summer. He was fired for improper use of an official database, a DHS official said.",
+    "link": "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting",
+    "thumbnail": "",
+    "pubDate": "2026-12-23T01:19:06+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Fresh Meal Plan Review: How Does the Prepared Meal Delivery Service Taste? (2026)",
+    "description": "I tried the fully-prepared meal delivery service for a week—here are my first impressions.",
+    "link": "https://www.bonappetit.com/story/fresh-meal-plan-review",
+    "thumbnail": "https://assets.bonappetit.com/photos/6b2b0b32c7000d99e0a30952/master/pass/Fresh%20Meal%20Plan%20Review.jpg",
+    "pubDate": "2026-12-23T01:18:48+00:00",
+    "category": "food"
+  },
+  {
+    "title": "Trump, After Meeting With Israeli Prime Minister, Says No Immediate Plan to Strike Iran",
+    "description": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-23T01:17:07+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+    "description": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+    "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-23T01:11:17+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+    "description": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+    "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b04573f-1797981271.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-23T01:08:42+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+    "pubDate": "2026-12-23T01:08:35+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+    "description": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office. The verdict came after 12 days of jury deliberation. Continue reading...",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
+    "thumbnail": "https://i.guim.co.uk/img/media/23fb69ac7e33c4dd8af8748fad0eace0b5e8df71/500_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=32b364dabb0205921e499917be01be1b",
+    "pubDate": "2026-12-23T01:07:54+00:00",
+    "category": "world"
+  },
+  {
+    "title": "William Kennedy, Albany bard who won a Pulitzer for ‘Ironweed,’ dies at 98",
+    "description": "He chronicled his hometown in eight lyrical, loosely interconnected novels.",
+    "link": "https://www.washingtonpost.com/books/2026/12/22/william-kennedy-albany-bard-who-won-pulitzer-ironweed-dies-98",
+    "thumbnail": "",
+    "pubDate": "2026-12-23T01:05:47+00:00",
+    "category": "world"
+  },
+  {
+    "title": "5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst",
+    "description": "Many marvel heroes die in Avngers Doomsday. While some deaths were glorious, these five were wasted",
+    "link": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thor-odinforce.jpeg",
+    "pubDate": "2026-12-23T01:00:18+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+    "description": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This mont",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+    "thumbnail": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=140&quality=85&auto=format&fit=max&s=f2b44c9e21f5acc4682d2bf6ae93304a",
+    "pubDate": "2026-12-23T00:59:26+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+    "description": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. In remarks to the press after their",
+    "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "thumbnail": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=fd51a2d67113c341ee99b19ab4cc58fc",
+    "pubDate": "2026-12-23T00:57:38+00:00",
+    "category": "world"
+  },
+  {
+    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "description": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg",
+    "pubDate": "2026-12-23T00:55:18+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "US homeland security orders Somali refugees to leave country or be deported",
+    "description": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate depo",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+    "thumbnail": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7",
+    "pubDate": "2026-12-23T00:55:17+00:00",
+    "category": "world"
+  },
+  {
+    "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+    "description": "A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.",
+    "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+    "thumbnail": "https://static01.nyt.com/images/2023/07/11/multimedia/00Kennedy_William1-czqk/00Kennedy_William1-czqk-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-23T00:50:04+00:00",
+    "category": "world"
+  },
+  {
+    "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1KN_L.jpg",
+    "pubDate": "2026-12-23T00:48:35+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "SpaceX completes historic double-catch of orbital rocket",
+    "description": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&quality=80",
+    "pubDate": "2026-12-23T00:47:26+00:00",
+    "category": "world"
+  },
+  {
+    "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
+    "description": "Psychologists and board game experts share their tips for keeping the peace at Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/c61wr217njx2o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/525d/live/bf4c81a0-f953-11f1-a11e-7d1d67700488.jpg",
+    "pubDate": "2026-12-23T00:44:43+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Chile charges Anglo American executives over copper mine river spill",
+    "description": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the capital’s drinking water, authorities said. The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo Amer",
+    "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+    "thumbnail": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f",
+    "pubDate": "2026-12-23T00:44:34+00:00",
+    "category": "world"
+  },
+  {
+    "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+    "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+    "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+    "pubDate": "2026-12-23T00:36:26+00:00",
+    "category": "world"
+  },
+  {
+    "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+    "description": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+    "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-23T00:33:28+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Wave of high-profile burglaries rattles Los Angeles before holidays",
+    "description": "Spate of brazen crimes, including at celebrity and industry homes, within a short time span draw unease A wave of burglaries has swept affluent pockets of Los Angeles during the holiday season, as thieves target high-end valuables. Burglars barged into a Los Feliz home last week, forcing a woman to hole up in a bedroom closet. A masked robber fled after seeing her crouched there. Continue reading...",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
+    "thumbnail": "https://i.guim.co.uk/img/media/56db3f3800d627f40e53b3c34fbb41f4b07a81e8/732_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=aeb26738c64c4bceade415219684dccc",
+    "pubDate": "2026-12-23T00:33:10+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Somali refugees told to leave the U.S. by Feb. 15 or face deportation",
+    "description": "DHS Secretary Markwayne Mullin encouraged refugees without permanent legal residency to “self deport” back to their home country with assistance from his agency, including a $3,000 stipend and free flight.",
+    "link": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily",
+    "thumbnail": "",
+    "pubDate": "2026-12-23T00:31:31+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+    "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+    "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
+    "pubDate": "2026-12-23T00:24:28+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+    "description": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-23T00:18:25+00:00",
+    "category": "world"
+  },
+  {
+    "title": "BOJ board agreed to keep hiking rates, October minutes show",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBM00G_L.jpg",
+    "pubDate": "2026-12-23T00:18:21+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "William Kennedy: An Appreciation",
+    "description": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him.",
+    "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22kennedy-william-hbtv/22kennedy-william-hbtv-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-23T00:14:22+00:00",
+    "category": "world"
+  },
+  {
+    "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+    "description": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales to nine, and instead reduce the total by half. The prime minister plans to condense the existing 43 police constabularies in England and Wales to a “minimum of 20”, the Times report",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+    "thumbnail": "https://i.guim.co.uk/img/media/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=b7721a0ffcc40bdf3ca62775e2818b51",
+    "pubDate": "2026-12-23T00:14:09+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+    "description": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+    "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
+    "pubDate": "2026-12-23T00:10:34+00:00",
+    "category": "world"
   },
   {
     "title": "Severe weather threatens busy US holiday travel",
     "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
     "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
-    "pubDate": "2026-12-22T21:24:46+00:00",
+    "pubDate": "2026-12-23T00:07:08+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Why TV prices are beating inflation",
+    "description": "When most things are getting more expensive, televisions have become better value. Why is that?",
+    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+    "pubDate": "2026-12-23T00:01:37+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+    "description": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064455Z_580292385_RC2TCPAAK8WK_RTRMADP_3_IRAQ-SECURITY-1797925013.jpg?resize=1920%2C1440",
+    "pubDate": "2026-12-23T00:00:00+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+    "pubDate": "2026-12-22T23:56:51+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Cramer's lightning round: Buy IBM",
+    "description": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+    "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108437537-1792505935354-gettyimages-2285488530-US_STOCKS.jpeg?v=1792505956&w=1920&h=1080",
+    "pubDate": "2026-12-22T23:55:01+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+    "description": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+    "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108571545-1797397509362-gettyimages-2207175516-img_0713.jpeg?v=1797914056&w=1920&h=1080",
+    "pubDate": "2026-12-22T23:45:21+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+    "description": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts A federal judge has blocked a New York City law requiring app-based ⁠delivery services to have ⁠just cause to deactivate ​drivers, siding with Amazon, Uber Technologies and Instacart in a joint lawsuit. The US district judge Valerie Caproni in Manhattan said in an order issued on Monday that the ⁠law, which also require",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+    "thumbnail": "https://i.guim.co.uk/img/media/7c9b6ca6b278c221073efc4a9913038f304bbe4c/875_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=ce2f2fe2ddddff5944fba672f5bb20c9",
+    "pubDate": "2026-12-22T23:42:52+00:00",
+    "category": "world"
+  },
+  {
+    "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
+    "description": "Kennedy’s son says the novelist, who won Pulitzer for Ironweed, stayed ‘sharp as a tack’ until week before death William Kennedy , the Pulitzer prize-winning author who spun tales about fixers, swells and drifters from New York state capital Albany’s wide-open past in such novels as Ironweed, Roscoe and Legs, died on Tuesday. He was 98. Kennedy had been “sharp as a tack” until about a week ago before taking a downward turn, said his son",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
+    "thumbnail": "https://i.guim.co.uk/img/media/eae662753caaf804afa6e66fa2d66ee870d7d1da/1185_0_3018_2414/master/3018.jpg?width=140&quality=85&auto=format&fit=max&s=7e1ba095f61d75d7e2298bf4d99d7dcd",
+    "pubDate": "2026-12-22T23:31:47+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Google Home received an update in time for Christmas: Here's what's different",
+    "description": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+    "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different",
+    "thumbnail": "https://www.engadget.com/img/gallery/google-home-received-an-update-in-time-for-christmas-heres-whats-different/l-intro-1797981774.jpg",
+    "pubDate": "2026-12-22T23:29:46+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T23:28:05+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Argentine court convicts members of Maradona’s medical team in homicide trial",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/argentine-court-convicts-members-of-maradonas-medical-team-in-homicide-trial-5100610",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1A4_L.jpg",
+    "pubDate": "2026-12-22T23:24:39+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+    "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+    "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108561747-1796152380599-108561747-1796152324907-gettyimages-2307232391-AFP_D97T7NU.jpg?v=1796152391&w=1920&h=1080",
+    "pubDate": "2026-12-22T23:24:32+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+    "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-22T23:21:32+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Inside Trump's $25m deal to buy American Red Cross building",
+    "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+    "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+    "pubDate": "2026-12-22T23:17:10+00:00",
+    "category": "world"
+  },
+  {
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "description": "Historically, NASA has moved quickly to address issues with the cooling system.",
+    "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+    "pubDate": "2026-12-22T23:14:44+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+    "description": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
+    "link": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T23:14:06+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+    "description": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-wh-comms-kvmw/22dc-wh-comms-kvmw-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-22T23:13:08+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+    "description": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T23:12:44+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Texas scores legal win in suit over TikTok’s parental controls",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-5101453",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1S5_L.jpg",
+    "pubDate": "2026-12-22T23:12:21+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+    "description": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg",
+    "pubDate": "2026-12-22T23:02:28+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+    "description": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. The Pharmaceutical Benefits Advisory Committee recommended at its November meeting that MS-2 Step, a combination of mifepristone and misoprostol,",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+    "thumbnail": "https://i.guim.co.uk/img/media/31d1244ea3e5d79b36a00b7dfd8d83ce8d7dc481/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=f0d6be6ff48de02863302f208d5ab174",
+    "pubDate": "2026-12-22T23:00:15+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Why it's important to regularly clean your Fitbit",
+    "description": "Your fitness tracker can pick up a ton of bacteria.",
+    "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit",
+    "thumbnail": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
+    "pubDate": "2026-12-22T23:00:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Anderson celebrates birthday with win over Smith",
+    "description": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4cb/live/de0635e0-fe4a-11f1-857b-116d6e26972c.jpg",
+    "pubDate": "2026-12-22T22:59:36+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
+    "description": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
+    "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-liberal-jews-kvhf/22nat-liberal-jews-kvhf-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-22T22:56:56+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+    "description": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:55:17+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+    "description": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+    "thumbnail": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7",
+    "pubDate": "2026-12-22T22:52:59+00:00",
+    "category": "world"
+  },
+  {
+    "title": "43 Best Soup Recipes for Every Season",
+    "description": "From saffron-scented bouillabaisse to a 20-minute frozen-tortellini soup.",
+    "link": "https://www.bonappetit.com/gallery/soup-recipes-ideas",
+    "thumbnail": "https://assets.bonappetit.com/photos/656f4af5e5b0764454c6acc5/master/pass/20231120-WEB-Chicken-Pot-Pie-Soup-6522%20copy2.jpg",
+    "pubDate": "2026-12-22T22:51:28+00:00",
+    "category": "food"
+  },
+  {
+    "title": "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
+    "description": "Freshly announced at The Game Awards, these six promising new Steam games are coming from some of gaming's best indie developers.",
+    "link": "https://www.polygon.com/wishlister-dec-22",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg",
+    "pubDate": "2026-12-22T22:47:31+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Brazil police carry out searches in money-laundering probe involving Flavio Bolsonaro",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/brazil-police-conduct-raids-in-probe-involving-flavio-bolsonaro-sources-say-5099872",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL0SV_L.jpg",
+    "pubDate": "2026-12-22T22:42:40+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+    "pubDate": "2026-12-22T22:41:22+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:38:03+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+    "description": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+    "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
+    "pubDate": "2026-12-22T22:37:13+00:00",
+    "category": "world"
+  },
+  {
+    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+    "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:36:31+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+    "description": "Deceased understood to have been driving car involved in late-night single-vehicle crash in south-east London A 17-year-old boy has died after being found with stab wounds following a car crash at a roundabout in Greenwich, south-east London. The Metropolitan police have launched a murder investigation, with detectives carrying out inquiries and appealing for information. No arrests have been made yet. Continue reading...",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+    "thumbnail": "https://i.guim.co.uk/img/media/fb5cb079ef887188cd92d3a14c65b01d98f43060/32_0_960_768/master/960.jpg?width=140&quality=85&auto=format&fit=max&s=a7407c44ead7c0d1cf750129e3b840be",
+    "pubDate": "2026-12-22T22:32:56+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Where to find the ghost cats and pet cemetary in GTA 6",
+    "description": "GTA 6's ghost cats are part of its Pet Sematary Easter egg. Here's where to find the ghost cats in GTA 6 and what to do at the pet cemetery",
+    "link": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg",
+    "pubDate": "2026-12-22T22:30:28+00:00",
+    "category": "games"
+  },
+  {
+    "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "description": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+    "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+    "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
+    "pubDate": "2026-12-22T22:30:19+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Tech Life",
+    "description": "A fictional scenario tests international experts on how to handle an AI emergency.",
+    "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1",
+    "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
+    "pubDate": "2026-12-22T22:30:00+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
+    "description": "Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-cong-lfbj/22dc-cong-lfbj-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-22T22:24:58+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Crane falls onto six-storey apartment building in Istanbul",
+    "description": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:17:06+00:00",
+    "category": "world"
+  },
+  {
+    "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+    "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
+    "pubDate": "2026-12-22T22:17:03+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+    "description": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:13:39+00:00",
+    "category": "world"
+  },
+  {
+    "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+    "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:06:12+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+    "description": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
+    "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:04:29+00:00",
+    "category": "crypto"
+  },
+  {
+    "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL02O_L.jpg",
+    "pubDate": "2026-12-22T22:00:40+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
+    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
+    "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+    "pubDate": "2026-12-22T22:00:19+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 23, #1025",
+    "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1025 on Wednesday, Dec. 23.",
+    "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-23-puzzle-1025",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+    "pubDate": "2026-12-22T22:00:05+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 23, #2013",
+    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2013 on Wedneday, Dec. 23, then the answer, plus yesterday’s word.",
+    "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-23-puzzle-2013",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+    "pubDate": "2026-12-22T22:00:04+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Today’s NYT Connections Hints and Answers for Wednesday, Dec. 23, #1291",
+    "description": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,291 on Wednesday, Dec. 23, then all four answers.",
+    "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-and-answers-for-wednesday-dec-23-1291",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+    "pubDate": "2026-12-22T22:00:04+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Former NYC SantaCon organizer pleads guilty to tax fraud",
+    "description": "Stefan Pildes used some of the proceeds from the Christmas-themed bar crawl to bankroll expensive meals, home renovations and luxury vehicles, prosecutors say.",
+    "link": "https://www.washingtonpost.com/nation/2026/12/22/former-nyc-santacon-organizer-pleads-guilty-tax-fraud",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T22:00:00+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+    "description": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda3/live/414fb740-fe53-11f1-912d-07df3ec805f9.jpg",
+    "pubDate": "2026-12-22T21:55:49+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+    "description": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+    "link": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg",
+    "pubDate": "2026-12-22T21:51:30+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "description": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+    "pubDate": "2026-12-22T21:44:53+00:00",
+    "category": "world"
+  },
+  {
+    "title": "What Medieval Monks Can Teach Us About A.I.",
+    "description": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
+    "link": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/opinion/22harrington-image/22harrington-image-mediumSquareAt3X.jpg",
+    "pubDate": "2026-12-22T21:43:49+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Share Energy set to increase electricity prices by 21%",
+    "description": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+    "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
+    "pubDate": "2026-12-22T21:37:36+00:00",
+    "category": "finance"
+  },
+  {
+    "title": "Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach",
+    "description": "The care guide for the iPhone Duo includes avoiding soap and sand and advises you not to store physical objects inside the phone’s hinge.",
+    "link": "https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_0993.jpeg",
+    "pubDate": "2026-12-22T21:36:13+00:00",
+    "category": "technology"
+  },
+  {
+    "title": "Maradona’s medical team sentenced over football legend’s death",
+    "description": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T21:34:26+00:00",
+    "category": "world"
+  },
+  {
+    "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+    "description": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was among the injured in the south-eastern city of Zaporizhzhia, which has come under intensified attacks from Moscow this month. It had a prewar population of 700",
+    "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+    "thumbnail": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=427d69901f6303ccb8c3bb4f422dd03f",
+    "pubDate": "2026-12-22T21:33:45+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+    "pubDate": "2026-12-22T21:32:03+00:00",
+    "category": "world"
+  },
+  {
+    "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+    "description": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T21:31:52+00:00",
+    "category": "world"
+  },
+  {
+    "title": "The 11 Best Video Game Hidden Gems of 2026",
+    "description": "2026 brought us a long list of deep cuts and hidden gems that will keep you playing catch-up well into 2027.",
+    "link": "https://www.polygon.com/best-gaming-hidden-gems-2026",
+    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg",
+    "pubDate": "2026-12-22T21:30:18+00:00",
+    "category": "games"
+  },
+  {
+    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "description": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
+    "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "pubDate": "2026-12-22T21:27:12+00:00",
+    "category": "games"
+  },
+  {
+    "title": "Are Hezbollah protests an existential fight?",
+    "description": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T21:26:19+00:00",
     "category": "world"
   },
   {
@@ -24,20 +768,20 @@
     "category": "games"
   },
   {
-    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-    "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-22T21:23:32+00:00",
-    "category": "world"
-  },
-  {
     "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
     "description": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
     "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
     "thumbnail": "https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&w=1920&h=1080",
     "pubDate": "2026-12-22T21:22:48+00:00",
     "category": "finance"
+  },
+  {
+    "title": "Blackouts and high prices dim Christmas in Cuba",
+    "description": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T21:21:46+00:00",
+    "category": "world"
   },
   {
     "title": "The US Government Is Officially Suing Roblox",
@@ -64,12 +808,20 @@
     "category": "finance"
   },
   {
-    "title": "Anderson celebrates birthday with win over Smith",
-    "description": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4cb/live/de0635e0-fe4a-11f1-857b-116d6e26972c.jpg",
-    "pubDate": "2026-12-22T21:15:27+00:00",
+    "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+    "description": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T21:19:02+00:00",
     "category": "world"
+  },
+  {
+    "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
+    "description": "Three viral videos show a creepier side of the latest Astra model from OpenAI.",
+    "link": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents",
+    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2287606982.jpg",
+    "pubDate": "2026-12-22T21:18:00+00:00",
+    "category": "technology"
   },
   {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -80,19 +832,19 @@
     "category": "technology"
   },
   {
+    "title": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
+    "description": "",
+    "link": "https://www.investing.com/news/economy-news/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting-5099378",
+    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBK1W5_L.jpg",
+    "pubDate": "2026-12-22T21:12:20+00:00",
+    "category": "finance"
+  },
+  {
     "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
     "description": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
     "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs",
     "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ad311-1797968657.jpg?resize=1920%2C1440",
     "pubDate": "2026-12-22T21:09:30+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
-    "pubDate": "2026-12-22T21:08:21+00:00",
     "category": "world"
   },
   {
@@ -120,22 +872,6 @@
     "category": "games"
   },
   {
-    "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-    "description": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg",
-    "pubDate": "2026-12-22T21:03:33+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-    "description": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-    "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-22T21:03:08+00:00",
-    "category": "finance"
-  },
-  {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "description": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
     "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
@@ -160,14 +896,6 @@
     "category": "finance"
   },
   {
-    "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1KN_L.jpg",
-    "pubDate": "2026-12-22T21:00:24+00:00",
-    "category": "finance"
-  },
-  {
     "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
     "description": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
     "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
@@ -182,14 +910,6 @@
     "thumbnail": "https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg",
     "pubDate": "2026-12-22T21:00:00+00:00",
     "category": "technology"
-  },
-  {
-    "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
-    "description": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
-    "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-liberal-jews-kvhf/22nat-liberal-jews-kvhf-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-22T20:58:09+00:00",
-    "category": "world"
   },
   {
     "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool",
@@ -209,19 +929,11 @@
   },
   {
     "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-    "description": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
+    "description": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
     "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director",
     "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2ae36d65-1797972845.jpg?resize=1920%2C1440",
     "pubDate": "2026-12-22T20:57:10+00:00",
     "category": "world"
-  },
-  {
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-    "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108561747-1796152380599-108561747-1796152324907-gettyimages-2307232391-AFP_D97T7NU.jpg?v=1796152391&w=1920&h=1080",
-    "pubDate": "2026-12-22T20:56:26+00:00",
-    "category": "finance"
   },
   {
     "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
@@ -232,28 +944,20 @@
     "category": "technology"
   },
   {
-    "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
-    "description": "Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “Th",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-    "thumbnail": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=140&quality=85&auto=format&fit=max&s=cd6ca1e0e98be4d2f6e6147c5bb9e5d0",
-    "pubDate": "2026-12-22T20:44:47+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-    "description": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-22T20:44:01+00:00",
-    "category": "world"
-  },
-  {
     "title": "AI agents are asking questions about their consciousness",
     "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
     "thumbnail": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
     "pubDate": "2026-12-22T20:43:51+00:00",
     "category": "technology"
+  },
+  {
+    "title": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster",
+    "description": "Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.",
+    "link": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+    "thumbnail": "",
+    "pubDate": "2026-12-22T20:41:27+00:00",
+    "category": "world"
   },
   {
     "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -376,14 +1080,6 @@
     "category": "world"
   },
   {
-    "title": "Argentine court convicts members of Maradona’s medical team in homicide trial",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/argentine-court-convicts-members-of-maradonas-medical-team-in-homicide-trial-5100610",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1A4_L.jpg",
-    "pubDate": "2026-12-22T20:06:49+00:00",
-    "category": "finance"
-  },
-  {
     "title": "What we know about Ukraine's new ballistic missile",
     "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
     "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
@@ -408,19 +1104,11 @@
     "category": "world"
   },
   {
-    "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
-    "description": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+    "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
+    "description": "Eisenkot met Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm",
     "thumbnail": "",
     "pubDate": "2026-12-22T20:01:27+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-    "description": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia. A bushfire burning north-east of Launceston was downgraded on",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-    "thumbnail": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7",
-    "pubDate": "2026-12-22T19:59:35+00:00",
     "category": "world"
   },
   {
@@ -808,14 +1496,6 @@
     "category": "technology"
   },
   {
-    "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBL02O_L.jpg",
-    "pubDate": "2026-12-22T18:42:39+00:00",
-    "category": "finance"
-  },
-  {
     "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
     "description": "The former president has suggested he could be arrested too after several of his allies were detained.",
     "link": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next",
@@ -861,14 +1541,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
     "pubDate": "2026-12-22T18:28:47+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
-    "description": "Male victim understood to have been driving car involved in single-vehicle crash in Greenwich, south-east London A 17-year-old boy has died after being found with stab wounds after a car crash at a roundabout in Greenwich, south-east London. The Metropolitan police have launched a murder investigation, with detectives carrying out inquiries and appealing for information. No arrests have been made yet. Continue reading...",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-    "thumbnail": "https://i.guim.co.uk/img/media/fb5cb079ef887188cd92d3a14c65b01d98f43060/32_0_960_768/master/960.jpg?width=140&quality=85&auto=format&fit=max&s=a7407c44ead7c0d1cf750129e3b840be",
-    "pubDate": "2026-12-22T18:28:05+00:00",
     "category": "world"
   },
   {
@@ -936,10 +1608,10 @@
     "category": "games"
   },
   {
-    "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
-    "description": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His paren",
+    "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+    "description": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents t",
     "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-    "thumbnail": "https://i.guim.co.uk/img/media/c9e8980887140d065a0b290ad71868450d6abe90/1081_0_5406_4325/master/5406.jpg?width=140&quality=85&auto=format&fit=max&s=10c4cdd150ce657a566ac01a422fa4a1",
+    "thumbnail": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=140&quality=85&auto=format&fit=max&s=3bc215949afc4960481b878735aa2fae",
     "pubDate": "2026-12-22T18:01:51+00:00",
     "category": "world"
   },
@@ -1048,6 +1720,14 @@
     "category": "technology"
   },
   {
+    "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+    "description": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646d/live/b4043e80-fe28-11f1-8a12-ff4890b186c7.jpg",
+    "pubDate": "2026-12-22T17:44:23+00:00",
+    "category": "world"
+  },
+  {
     "title": "Exclusive-Italy’s bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
     "description": "",
     "link": "https://www.investing.com/news/economy-news/exclusiveitalys-bid-for-eubacked-ai-gigafactory-at-risk-as-statebacked-firms-balk-sources-say-5100737",
@@ -1125,7 +1805,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
     "pubDate": "2026-12-22T17:21:29+00:00",
-    "category": "world"
+    "category": "technology"
   },
   {
     "title": "Uber and WeRide expand self-driving vehicle partnership to London",
@@ -1174,6 +1854,14 @@
     "thumbnail": "https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg",
     "pubDate": "2026-12-22T17:15:00+00:00",
     "category": "technology"
+  },
+  {
+    "title": "Teenager found with fatal stab wounds after crash",
+    "description": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7511/live/2393de20-2dc0-11f1-b45a-13c2fd78bbe1.jpg",
+    "pubDate": "2026-12-22T17:14:37+00:00",
+    "category": "world"
   },
   {
     "title": "Houthis and Yemen government trade blame after strike kills 17",
@@ -1408,6 +2096,14 @@
     "category": "crypto"
   },
   {
+    "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+    "description": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all",
+    "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+    "thumbnail": "https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=140&quality=85&auto=format&fit=max&s=61c5630e828cf0698c9fcee0bf81e2b5",
+    "pubDate": "2026-12-22T16:00:07+00:00",
+    "category": "technology"
+  },
+  {
     "title": "Marvel Quietly Confirms the Fates of Avengers: Doomsday’s Heroes in Secret Wars",
     "description": "Marvel is teasing the Avengers: Secret Wars cast entirely on social media, but it also hints that some heroes won’t return",
     "link": "https://www.polygon.com/avengers-secret-wars-doomsday-cast-returning-heroes-mcu-instagram-reveal",
@@ -1481,7 +2177,7 @@
   },
   {
     "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-    "description": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had appealed against the court ruling in February 2025 in which he was found guilty of",
+    "description": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation (RFEF) had appealed against the court ruling in February 2025 in which he was found gui",
     "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
     "thumbnail": "https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=140&quality=85&auto=format&fit=max&s=15aec28984b81a4ba116b16334c9d93e",
     "pubDate": "2026-12-22T15:47:35+00:00",
@@ -1525,14 +2221,6 @@
     "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
     "pubDate": "2026-12-22T15:38:48+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
-    "description": "The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-22T15:34:09+00:00",
     "category": "world"
   },
   {
@@ -1581,14 +2269,6 @@
     "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
     "thumbnail": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560",
     "pubDate": "2026-12-22T15:19:34+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-    "pubDate": "2026-12-22T15:18:27+00:00",
     "category": "world"
   },
   {
@@ -1944,14 +2624,6 @@
     "category": "technology"
   },
   {
-    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-    "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-    "pubDate": "2026-12-22T14:07:48+00:00",
-    "category": "world"
-  },
-  {
     "title": "US car buyers paid record prices in December, JD Power says",
     "description": "",
     "link": "https://www.investing.com/news/economy-news/us-car-buyers-paid-record-prices-in-december-jd-power-says-5100411",
@@ -2009,7 +2681,7 @@
   },
   {
     "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-    "description": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...",
+    "description": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading.",
     "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
     "thumbnail": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b",
     "pubDate": "2026-12-22T14:00:07+00:00",
@@ -2054,14 +2726,6 @@
     "thumbnail": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300",
     "pubDate": "2026-12-22T13:40:00+00:00",
     "category": "games"
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-    "pubDate": "2026-12-22T13:37:09+00:00",
-    "category": "crypto"
   },
   {
     "title": "Israeli students shave heads in solidarity with detained Palestinian",
@@ -2360,7 +3024,7 @@
     "category": "crypto"
   },
   {
-    "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+    "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
     "description": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
     "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
     "thumbnail": "",
@@ -2568,14 +3232,6 @@
     "category": "world"
   },
   {
-    "title": "Senegal secures $2 billion IMF rescue, paving way for debt restructuring",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting-5099378",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXMPEMBK1W5_L.jpg",
-    "pubDate": "2026-12-22T12:12:18+00:00",
-    "category": "finance"
-  },
-  {
     "title": "Slate's no-frills electric pickup is now in production",
     "description": "Slate confirmed it has begun production of its no-frills electric truck, which starts at $24,950.",
     "link": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us",
@@ -2649,7 +3305,7 @@
   },
   {
     "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-    "description": "The payout follows Galaxy's decision to pull out of a $1.2 million acquisition in 2022 as crypto markets crumbled.",
+    "description": "The payout follows Galaxy's decision to pull out of a $1.2 billion acquisition in 2022 as crypto markets crumbled.",
     "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
     "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/05b546743c9c24f4091cece89ebaf7fad410651a-5616x3159.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "pubDate": "2026-12-22T11:55:12+00:00",
@@ -2833,7 +3489,7 @@
   },
   {
     "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
-    "description": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most Two metres long by two metres wide, the crude shelter was too small for them to",
+    "description": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most. Two metres long by two metres wide, the crude shelter was too small for them to",
     "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
     "thumbnail": "https://i.guim.co.uk/img/media/8c0ce3c71fef1da6f058acf831c2a5bead4fa06d/678_0_3538_2832/master/3538.jpg?width=140&quality=85&auto=format&fit=max&s=1a3513d1046b8419d3942e7a16901974",
     "pubDate": "2026-12-22T10:56:13+00:00",
@@ -2989,14 +3645,6 @@
     "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
     "thumbnail": "https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg",
     "pubDate": "2026-12-22T10:01:41+00:00",
-    "category": "world"
-  },
-  {
-    "title": "What Medieval Monks Can Teach Us About A.I.",
-    "description": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
-    "link": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/opinion/22harrington-image/22harrington-image-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-22T10:01:31+00:00",
     "category": "world"
   },
   {
@@ -3224,7 +3872,7 @@
     "category": "world"
   },
   {
-    "title": "On the front line of the fight to stop Ebola spreading in DR Congo",
+    "title": "Inside the fight to stop Ebola spreading in DR Congo",
     "description": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
     "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg",
@@ -3496,7 +4144,7 @@
     "category": "world"
   },
   {
-    "title": "Iranians tell of escalating torture and executions",
+    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
     "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
     "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
@@ -4398,14 +5046,6 @@
     "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/the-witcher-3-songs-of-the-past-key-art-cropped.png",
     "pubDate": "2026-12-21T22:00:19+00:00",
     "category": "games"
-  },
-  {
-    "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
-    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
-    "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012",
-    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-    "pubDate": "2026-12-21T22:00:16+00:00",
-    "category": "technology"
   },
   {
     "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
@@ -6813,7 +7453,7 @@
     "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
     "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
     "pubDate": "2026-12-21T12:00:51+00:00",
-    "category": "technology"
+    "category": "ai"
   },
   {
     "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
@@ -23358,645 +23998,5 @@
     "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg",
     "pubDate": "2026-12-17T11:05:43+00:00",
     "category": "world"
-  },
-  {
-    "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-    "description": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic possession, it is a battleg",
-    "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-    "thumbnail": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d",
-    "pubDate": "2026-12-17T11:00:40+00:00",
-    "category": "world"
-  },
-  {
-    "title": "iOS 27 Cheat Sheet: Your Expert Guide to the iPhone Update",
-    "description": "Here’s everything you need to know about the latest iOS 27 updates and how different iPhone features work.",
-    "link": "https://www.cnet.com/tech/services-and-software/ios-27-cheat-sheet",
-    "thumbnail": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-08.jpg",
-    "pubDate": "2026-12-17T11:00:15+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "California races to save beaches cut off from their main source of sand",
-    "description": "With record-high sea levels this fall, the Pacific scoured away beaches that protect homes and roads. Now the state must engineer its way out of a problem it created.",
-    "link": "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T11:00:01+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Sick or elderly immigrants less likely to be spared detention under Trump",
-    "description": "Past administrations gave more leeway to Immigration and Customs Enforcement officers to decide whether to detain someone who was pregnant or who presented complicated health issues.",
-    "link": "https://www.washingtonpost.com/immigration/2026/12/17/sick-or-elderly-immigrants-less-likely-be-spared-detention-under-trump",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T11:00:01+00:00",
-    "category": "world"
-  },
-  {
-    "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-    "description": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-    "link": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing",
-    "thumbnail": "https://media.wired.com/photos/6b184c57aa20b95254e31068/master/pass/Dune-is-Best-Kind-of-Fan-Fiction-Culture.jpg",
-    "pubDate": "2026-12-17T11:00:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
-    "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T11:00:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-    "description": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-    "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
-    "pubDate": "2026-12-17T10:59:20+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-    "description": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:58:02+00:00",
-    "category": "world"
-  },
-  {
-    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-    "description": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg",
-    "pubDate": "2026-12-17T10:55:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-    "description": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
-    "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
-    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg",
-    "pubDate": "2026-12-17T10:51:54+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-    "description": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:49:08+00:00",
-    "category": "world"
-  },
-  {
-    "title": "German car reviewer with 1M subscribers breaks down in tears test driving a Chinese EV past Ford's closing Cologne plant - Yahoo Finance",
-    "description": "German car reviewer with 1M subscribers breaks down in tears test driving a Chinese EV past Ford's closing Cologne plant Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORFlnWWg0emtleWV2YUl6VkNMU2RqNDJON19yNWZIcWxWQUQzQ2RXQnRRanNRM3FVNzJDWWV4SU9ob2I5MlBoN2VsMXhYWFpsRzk4Z3BBUDd0ZG5mVW1WYzY0cy0wTU5uRmRXemprLVhXSUVaUndKVE4tWXFfU1B1UW1XeEVHaWtNOG9RQ1hXNml6V044ZGl3?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:45:00+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "McIlroy goes close to hole-in-one with putter",
-    "description": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
-    "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg",
-    "pubDate": "2026-12-17T10:44:15+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-    "description": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:41:29+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Sam Altman’s ChatGPT Predicts a Monster Solana (SOL) Reversal: Could It Hit $180?",
-    "description": "Sam Altman's ChatGPT says Solana is near a potential basing zone and outlines a hypothetical bullish path to $180 by December 31, 2027. The post Sam Altman’s ChatGPT Predicts a Monster Solana (SOL) Reversal: Could It Hit $180? appeared first on Cryptonews .",
-    "link": "https://cryptonews.com/news/chatgpt-predicts-solana-sol-reversal-180-2027",
-    "thumbnail": "https://cryptonews.com/wp-content/uploads/2026/12/aip-chatgpt-predicts-solana-sol-reversal-180-2027-cover.jpg",
-    "pubDate": "2026-12-17T10:32:45+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-    "description": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-    "thumbnail": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-    "pubDate": "2026-12-17T10:30:41+00:00",
-    "category": "ai"
-  },
-  {
-    "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-    "description": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
-    "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:30:01+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Trump Accounts just topped $10 billion. Millions of kids still won’t get their full benefit - Yahoo Finance",
-    "description": "Trump Accounts just topped $10 billion. Millions of kids still won’t get their full benefit Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0tDVjNOZXJja1dkckJmcnJPcnl4b1Y2cTVWd3U5VlNudnZrZkhIY2JmVlplc19RMTg0WDVud1N2WHdyb0pEaTc3TTlRMTA5M1pzVWgtYzR1Z001UkxYRkZnczlCVDJYOXJNMUh3djFqU2hQdUEyWjh5NkVvcm5PWDVrektoOXpKRzUxa3JoOEdnWUlwVHBBSFJB?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:30:00+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-    "description": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:22:54+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-    "description": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:22:33+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-    "description": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:20:52+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-    "description": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee45/live/ffa83c90-f9f7-11f1-8fa1-a54610e984de.jpg",
-    "pubDate": "2026-12-17T10:12:48+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
-    "description": "Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.",
-    "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-iran-gold-surveillance-fcbz/17int-iran-gold-surveillance-fcbz-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T10:08:23+00:00",
-    "category": "world"
-  },
-  {
-    "title": "A company has been hacked and my data has been stolen - what should I do?",
-    "description": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
-    "pubDate": "2026-12-17T10:07:16+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "'Walking soccer' keeps athletes on the field into old age",
-    "description": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:06:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
-    "description": "A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.",
-    "link": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-16-amazon-nyc-promo-index/2026-12-16-amazon-nyc-promo-index-mediumSquareAt3X-v10.png",
-    "pubDate": "2026-12-17T10:04:30+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027. - Yahoo Finance",
-    "description": "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027. Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHZRQWpRSnE1eTlrZVZfOWJmMFNKN1NTRDJqcVh4c01JOU5BNW1pS3BfU3U2ekM2d3ZpLWdlSmtLSUx6bzhtZEhKR0JRLTNPQkVFa0hpN2JlVFhRM0lBdm5MalFKcS1LWWYyUmNsTjdzTWVLV1pYWDZ1VUNSVmF5MjkyaU1mS2w3NEhSSGdqejk0RTRUN05SOEFDR1BNZURx?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:04:02+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
-    "description": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
-    "link": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:02:32+00:00",
-    "category": "world"
-  },
-  {
-    "title": "How A.I. Is Speeding Up the Hunt for New Factory Sites",
-    "description": "Developers are using new tools to predict everything from how demographic changes could affect the available work force to how developments in preliminary stages can affect a proposal.",
-    "link": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-sqft-site-selection-04-kbwq/00biz-sqft-site-selection-04-kbwq-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T10:00:19+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-    "description": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Tony Blair, then the UK’s prime minister, and the newly inaugurated US president, George W Bush, were caught on the hop by the airstrikes involving their planes th",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-    "thumbnail": "https://i.guim.co.uk/img/media/6c2ced16e0c3342098a7d1d410409e0de456736a/44_0_1860_1488/master/1860.jpg?width=140&quality=85&auto=format&fit=max&s=79355c27078aac87e42d574f4ff0284f",
-    "pubDate": "2026-12-17T10:00:10+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
-    "description": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months of hard sleep to test this bed-in-a-box Simba mattress. I found it so instantly and soporifically comfortable that I told everyone it was the best mattress I’d ever reviewed. It ultimately lost that crown to the Otty Original Hybrid but, goo",
-    "link": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
-    "thumbnail": "https://i.guim.co.uk/img/media/413b74686ce88d2bbda85db2d05164ae6aeb0b36/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=88b12798f85f9a8ed63863f04355a057",
-    "pubDate": "2026-12-17T10:00:08+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On",
-    "description": "Thirty years ago, Vincent Paterson created a miniature spectacle for Robin Williams in “The Birdcage.” It merits a fresh round of applause — and a closer look.",
-    "link": "https://www.nytimes.com/2026/12/17/arts/dance/the-birdcage-dance-robin-williams-fosse.html",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:00:08+00:00",
-    "category": "world"
-  },
-  {
-    "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-    "description": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-    "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
-    "thumbnail": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Chipotle moves away from nonstick grill surfaces after PFAS backlash",
-    "description": "Chipotle customers protested after the company said it planned to use nonstick cooking surfaces.",
-    "link": "https://www.washingtonpost.com/health/2026/12/17/chipotle-moves-away-nonstick-grills-after-pfas-backlash",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-    "description": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
-    "description": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "'Due process rights trampled': U.S. deported record number of unaccompanied kids in 2026",
-    "description": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-    "description": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "10 Magnesium-Rich Foods That Are Better Than Supplements",
-    "description": "Upping your intake of this energy-boosting nutrient is easy with the right recipes.",
-    "link": "https://www.bonappetit.com/story/magnesium-rich-foods",
-    "thumbnail": "https://assets.bonappetit.com/photos/655646362801e74720d6e438/master/pass/20230926-1223-DIS-1100.jpg",
-    "pubDate": "2026-12-17T10:00:00+00:00",
-    "category": "food"
-  },
-  {
-    "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-    "description": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official",
-    "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-    "thumbnail": "https://i.guim.co.uk/img/media/cf13b842e1e60225e6d8cacd4ae0fb4c8c0cebd8/15_0_1650_1320/master/1650.jpg?width=140&quality=85&auto=format&fit=max&s=1d7e9700831fd2e063d6dbab80b3e2e0",
-    "pubDate": "2026-12-17T09:45:09+00:00",
-    "category": "world"
-  },
-  {
-    "title": "These 10 charts show what changed in AI in 2026",
-    "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T09:40:09+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-    "description": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end.",
-    "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-    "thumbnail": "https://cdn.sanity.io/images/s3y3vcno/production/7e0aa4d73f62167c3ec9a89974f03437b819bb2f-541x304.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "pubDate": "2026-12-17T09:38:54+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Rising demand for charity's food and fuel vouchers",
-    "description": "The charity Caring Cooks says an increasing number of working families are asking for support.",
-    "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43cc/live/39ae7c80-f9fb-11f1-b462-6bbda1ac84cb.jpg",
-    "pubDate": "2026-12-17T09:36:04+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-    "description": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
-    "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
-    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg",
-    "pubDate": "2026-12-17T09:26:02+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Morning news brief",
-    "description": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T09:19:04+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Philippine Senate votes to impeach VP Sarah Duterte",
-    "description": "This is a breaking news story.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2366f794703-1797482231.jpg?resize=1920%2C1440",
-    "pubDate": "2026-12-17T09:04:16+00:00",
-    "category": "world"
-  },
-  {
-    "title": "3 ‘Peanuts’ Comics That Made History",
-    "description": "Charles Schulz’s Peanuts is already a part of American history, but these three comics actually made history",
-    "link": "https://www.polygon.com/3-peanuts-comics-that-made-history",
-    "thumbnail": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/images-3.jpeg",
-    "pubDate": "2026-12-17T09:00:17+00:00",
-    "category": "games"
-  },
-  {
-    "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-    "description": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-    "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-    "thumbnail": "https://image.cnbcfm.com/api/v1/image/108572801-1797485525572-gettyimages-2309530402-EU-India_Leaders_Meeting.jpeg?v=1797485559&w=1920&h=1080",
-    "pubDate": "2026-12-17T08:56:23+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "The evolution of Arsenal - what is the next step for Arteta?",
-    "description": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg",
-    "pubDate": "2026-12-17T08:43:19+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
-    "description": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-    "pubDate": "2026-12-17T08:39:29+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Trump defends decision to veto Epstein bill",
-    "description": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-TRUMP-1712-1797496551.png?resize=1920%2C1080&quality=80",
-    "pubDate": "2026-12-17T08:37:10+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-    "description": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants, takeaways, corner shops or pizza places have new s",
-    "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-    "thumbnail": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=140&quality=85&auto=format&fit=max&s=4e9b81b3ddb1513ca031a438cd77e2fc",
-    "pubDate": "2026-12-17T08:36:01+00:00",
-    "category": "technology"
-  },
-  {
-    "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-    "description": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b238d163585d-1797491990.jpg?resize=1920%2C1440",
-    "pubDate": "2026-12-17T08:35:06+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Man charged over 'targeted' hit-and-run death of social media influencer",
-    "description": "Peter Yuill was a self-styled survivalist who posted videos on social media under the name Scottish Survival Expert.",
-    "link": "https://www.bbc.co.uk/news/articles/ckqx554110xyo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37f3/live/646e3d10-fa06-11f1-9bd3-41cc38a77406.png",
-    "pubDate": "2026-12-17T08:34:06+00:00",
-    "category": "world"
-  },
-  {
-    "title": "US House rejects $1.15 trillion defence bill for third time",
-    "description": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/03/afp_69c449f1e7ff-1774471665.jpg?resize=1920%2C1440",
-    "pubDate": "2026-12-17T08:28:33+00:00",
-    "category": "world"
-  },
-  {
-    "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
-    "description": "Some claim that AI may already surpass human intelligence. What does that mean for us all?",
-    "link": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261119__D8394NG__v7__MidRes__TopshotUsEconomyMarketsTechnologyAiAnthropic-1796024564_713a15-1796026456.jpg?resize=1200%2C630&quality=80",
-    "pubDate": "2026-12-17T08:19:51+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-    "description": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-    "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
-    "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg",
-    "pubDate": "2026-12-17T08:17:35+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Lebanon: Restoring sovereignty and securing justice",
-    "description": "A UN report on Israeli violations must pave the way for accountability and the safe return of displaced Lebanese.",
-    "link": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b238ff98d-1797492729.jpg?resize=1920%2C1440",
-    "pubDate": "2026-12-17T08:09:15+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Senators press OCC’s Gould on World Liberty bank charter after USD1 depeg",
-    "description": "Gould said USD1 always had the reserves to redeem at $1, as House Democrats asked the OCC to hold final approval until it reviews the November 28 crash. The post Senators press OCC’s Gould on World Liberty bank charter after USD1 depeg appeared first on Cryptonews .",
-    "link": "https://cryptonews.com/news/senators-press-occ-world-liberty-financial-bank-charter",
-    "thumbnail": "https://cryptonews.com/wp-content/uploads/2026/12/dWb449BWu_CyuNO-U5ZPl_6GuFDw1s.jpg",
-    "pubDate": "2026-12-17T08:08:01+00:00",
-    "category": "crypto"
-  },
-  {
-    "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-    "description": "Salim Patel, who co-founded Adhan property group, buys budget chain’s 600 stores in UK and Ireland Poundland has been sold to a little-known Blackburn-based businessman in a last-ditch rescue deal that will save more than 10,000 jobs. Salim Patel, the co-founder of the property group Adhan, has bought all of the 600 budget stores in the UK and Ireland including the Dealz chain, its distribution centres and head office. Continue reading.",
-    "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
-    "thumbnail": "https://i.guim.co.uk/img/media/307f428501394950f1710859c6222e62843c7bb2/279_0_4650_3722/master/4650.jpg?width=140&quality=85&auto=format&fit=max&s=c31329c26a9d7c74c53693930f0d6ec4",
-    "pubDate": "2026-12-17T08:03:11+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-    "description": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-    "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-epstein-hfo-qzgw/00dc-epstein-hfo-qzgw-mediumSquareAt3X-v3.jpg",
-    "pubDate": "2026-12-17T08:03:11+00:00",
-    "category": "world"
-  },
-  {
-    "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
-    "description": "Argentina, Paraguay and Uruguay qualify despite hosting only one game each.",
-    "link": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T182926Z_1504553842_UP1EMCG1EPC9T_RTRMADP_3_SOCCER-INTERCONTINENTAL-PSG-MLS-1797491188.jpg?resize=1920%2C1440",
-    "pubDate": "2026-12-17T08:02:31+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Elite NYC Private School Ignored Signs of Sexual Abuse by Teacher, Lawsuit Says",
-    "description": "Parents of a former Packer Collegiate Institute student say their son, who died of a drug overdose at 27, had told friends he’d been sexually assaulted in the eighth grade.",
-    "link": "https://www.nytimes.com/2026/12/17/nyregion/private-school-sexual-assault.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-packer-lawsuit-top-01-thfj/16met-packer-lawsuit-top-01-thfj-mediumSquareAt3X-v2.jpg",
-    "pubDate": "2026-12-17T08:00:05+00:00",
-    "category": "world"
-  },
-  {
-    "title": "The Spurs player who returned four months after brain surgery",
-    "description": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg",
-    "pubDate": "2026-12-17T07:59:07+00:00",
-    "category": "world"
-  },
-  {
-    "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-    "description": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-    "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-    "pubDate": "2026-12-17T07:58:48+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-    "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-    "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
-    "pubDate": "2026-12-17T07:52:54+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
-    "description": "Rough weather brings added misery to over 1.4 million Palestinians living in tents or makeshift shelters.",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade",
-    "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261207__D9QJ4AV__v4__HighRes__TopshotPalestinianIsraelGazaConflict-1797495131.jpg?resize=1920%2C1440",
-    "pubDate": "2026-12-17T07:49:26+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Allianz Stadium to stage more events to boost revenue",
-    "description": "The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring \"meaningful benefits\" for both England rugby and the local area.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/127a/live/323260c0-f9e7-11f1-8ddd-87ce3ee87c38.jpg",
-    "pubDate": "2026-12-17T07:43:18+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
-    "description": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
-    "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-veterans-mvhq/16dc-veterans-mvhq-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T07:40:31+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
-    "description": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
-    "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-rotor-vjwh/16dc-rotor-vjwh-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T07:37:53+00:00",
-    "category": "world"
-  },
-  {
-    "title": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
-    "description": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
-    "link": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-defensebill-ztck/16dc-defensebill-ztck-mediumSquareAt3X.jpg",
-    "pubDate": "2026-12-17T07:34:00+00:00",
-    "category": "world"
-  },
-  {
-    "title": "SpaceX says Musk can gift shares to children after lock-up waiver - Reuters",
-    "description": "SpaceX says Musk can gift shares to children after lock-up waiver Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T07:33:57+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
-    "description": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T07:32:28+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Death toll rises to 33 in India coal mine explosion",
-    "description": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T07:29:23+00:00",
-    "category": "world"
-  },
-  {
-    "title": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain - Reuters",
-    "description": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T07:26:32+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Asian stocks rally as AI trades roar back, central banks loom",
-    "description": "",
-    "link": "https://www.investing.com/news/economy-news/stocks-rally-ahead-on-cues-from-wall-street-central-banks-loom-5091426",
-    "thumbnail": "https://content-media.investing.com/trkd-images/LYNXNPEMBG03X_L.jpg",
-    "pubDate": "2026-12-17T07:18:40+00:00",
-    "category": "finance"
-  },
-  {
-    "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia - Reuters",
-    "description": "Peacemakers turned preppers, Nordics unite air power to deter Russia Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFY5TG1Ha1BsOXVHMjdBX0xBTFdNWWlqS1V6cjZiMHF4SThHY1dKY3E1M3RlSGZLZWwtckZYaDlINVhEZHl0cW9yUXpMVF90b0VETWdRaU9KSUVhUjdUMzZ1aWRTVmpreWRWMVlRUXBSVDhnSnZZSW5oVFhlalo3MllqdWRlMzU4REw2bU11dkRqeXB2WTRfUkNjNGE0Q0l2b3BsQ2VDUGp1Q1FXYjRxcUthVFBXZzRjalRjcl9MMHdCMjJ2aXc?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T07:17:48+00:00",
-    "category": "world"
-  },
-  {
-    "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
-    "description": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
-    "link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7233/live/bfd81500-f9f1-11f1-83aa-1be806eb3ef7.jpg",
-    "pubDate": "2026-12-17T07:12:47+00:00",
-    "category": "world"
-  },
-  {
-    "title": "PSG Financial Services says some client data was accessed after unusual activity - Reuters",
-    "description": "PSG Financial Services says some client data was accessed after unusual activity Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeXg2VktMVVlDU01CdERneFZQQV9rcnB2MkFEVnliZ2RjM1lWVmh6NGZSTUJKV0tLQ2t1bmg0TEZWN05ILVdUQXU0T0lSaXJiLWkyQ2lUUFhGeDZQTncyTVpVSlU4aUcwR1NyRVZIWThTSHplSVcxX0ZsSE9VYTVaMXNJVnBsRXNsN0laVlI1RUxwYW9aVlZJX05IbmNGT0gtN2RWZkhMLWtHNGRrY201UFkzMXNlQkpIYTVmSUhkVFpOYzhyZDFjZg?oc=5",
-    "thumbnail": "",
-    "pubDate": "2026-12-17T07:12:01+00:00",
-    "category": "world"
-  },
-  {
-    "title": "What we know about Andy Burnham's 10-year plan",
-    "description": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
-    "link": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f0/live/cfc2b910-f9e8-11f1-a427-219a16e113e9.jpg",
-    "pubDate": "2026-12-17T07:10:05+00:00",
-    "category": "finance"
   }
 ]
